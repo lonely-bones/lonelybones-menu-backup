@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_menu_items": 280,
-    "updated_at": "2026-11-25T23:03:05.194Z",
+    "updated_at": "2026-11-27T20:16:02.361Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -132,27 +132,27 @@
       "slug": "amber-valley-shatter-1g-alien-piff"
     },
     {
-      "id": 198364174,
-      "name": "Lonely Bones: Mix and Match 50 1G THC Distillate Penz $12 each!",
+      "id": 198745874,
+      "name": "Lonely Bones: 5 Mix and Match THC Distillate 1G Screw ON Thread $75",
       "category": "Concentrate",
       "edge_category": "Concentrates",
       "top_category": "Concentrates",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922912_dispo_bulk.jpg",
-      "image_local": "198364174.jpg",
+      "rating": 4.8,
+      "reviews_count": 5,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
+      "image_local": "198745874.jpg",
       "prices": [
         {
           "label": "each",
-          "price": 600.0,
+          "price": 75.0,
           "on_sale": false,
-          "original_price": 600.0
+          "original_price": 75.0
         }
       ],
       "current_deal_title": null,
-      "slug": "lonely-bones-strawberry-pop-rocks-1g-thc-distillate-disposable"
+      "slug": "lonely-bones-5-mix-and-match-thc-distillate-1g-5-10-thread-75"
     },
     {
       "id": 145008363,
@@ -278,47 +278,6 @@
       "slug": "koala-tea-grows-liquid-hot-magma-smalls"
     },
     {
-      "id": 210992006,
-      "name": "*$60/OZ* GR Farms : SUPER Boof",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977379_Pink_Guava_60.JPG",
-      "image_local": "210992006.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "g-r-farms-zoap-smalls"
-    },
-    {
       "id": 226706157,
       "name": "Tourma: Blue Slushie",
       "category": "Indica",
@@ -358,6 +317,47 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "tourma-blue-slushie"
+    },
+    {
+      "id": 210992006,
+      "name": "*$60/OZ* GR Farms : SUPER Boof",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977379_Pink_Guava_60.JPG",
+      "image_local": "210992006.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "g-r-farms-zoap-smalls"
     },
     {
       "id": 182957686,
@@ -401,47 +401,6 @@
       "slug": "new-tourma-apple-fritter"
     },
     {
-      "id": 180051350,
-      "name": "*Fresh Batch* Koala Tea Grows: Weighted Blanket Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 4.8,
-      "reviews_count": 19,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/440577804_weighted_blanket.JPG",
-      "image_local": "180051350.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "koala-tea-grows-weighted-blanket-smalls"
-    },
-    {
       "id": 176563287,
       "name": "*$60/OZ* GR Farm Purple Ice Water Smalls",
       "category": "Indica",
@@ -481,6 +440,47 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "purple-ice-water-smalls"
+    },
+    {
+      "id": 180051350,
+      "name": "*Fresh Batch* Koala Tea Grows: Weighted Blanket Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 4.8,
+      "reviews_count": 19,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/440577804_weighted_blanket.JPG",
+      "image_local": "180051350.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 40.0,
+          "on_sale": false,
+          "original_price": 40.0
+        },
+        {
+          "label": "1 oz",
+          "price": 80.0,
+          "on_sale": false,
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "koala-tea-grows-weighted-blanket-smalls"
     },
     {
       "id": 184388988,
@@ -1140,7 +1140,7 @@
     },
     {
       "id": 236827361,
-      "name": "*$60oz!* GR Farms: Grape Overload",
+      "name": "(HALF OZ LEFT) *$60oz!* GR Farms: Grape Overload",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -1769,29 +1769,6 @@
       "slug": "tourma-cannabis-gmo-cured-resin-1g-jar"
     },
     {
-      "id": 198745874,
-      "name": "Lonely Bones: 5 Mix and Match THC Distillate 1G Screw ON Thread $75",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.8,
-      "reviews_count": 5,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
-      "image_local": "198745874.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 75.0,
-          "on_sale": false,
-          "original_price": 75.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-5-mix-and-match-thc-distillate-1g-5-10-thread-75"
-    },
-    {
       "id": 176445949,
       "name": "*New Batch* Lonely Bones Dry Diamonds 14G Baller Jar",
       "category": "Concentrate",
@@ -1969,6 +1946,29 @@
       ],
       "current_deal_title": null,
       "slug": "gmo-cured-resin-14g-baller-jar-1e0642f4-7099-44a5-8997-47c736d995c2"
+    },
+    {
+      "id": 198364174,
+      "name": "Lonely Bones: Mix and Match 50 1G THC Distillate Penz $12 each!",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922912_dispo_bulk.jpg",
+      "image_local": "198364174.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 600.0,
+          "on_sale": false,
+          "original_price": 600.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "lonely-bones-strawberry-pop-rocks-1g-thc-distillate-disposable"
     },
     {
       "id": 204253531,
@@ -5942,8 +5942,8 @@
       "top_category": "Vape Pens",
       "genetics": "Sativa",
       "thc_pct": 0.0,
-      "rating": 4.3,
-      "reviews_count": 12,
+      "rating": 4.4,
+      "reviews_count": 13,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212117143.jpg",
       "prices": [
