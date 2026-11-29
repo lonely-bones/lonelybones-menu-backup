@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 280,
-    "updated_at": "2026-11-27T20:16:02.361Z",
+    "total_menu_items": 276,
+    "updated_at": "2026-11-28T19:40:27.142Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -9,17 +9,17 @@
   },
   "products": [
     {
-      "id": 216793820,
-      "name": "Moonbow Live Hash Rosin 3.5G Baller",
+      "id": 226905626,
+      "name": "Northern Terps: JMO AKA Garlic Jelly Live Hash Rosin 3.5G Baller",
       "category": "Concentrate",
       "edge_category": "Cold Cure Badder",
       "top_category": "Concentrates",
-      "genetics": "Indica",
+      "genetics": null,
       "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442347183_moonbow.JPG",
-      "image_local": "216793820.jpg",
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443909966_JMO.JPG",
+      "image_local": "226905626.jpg",
       "prices": [
         {
           "label": "1/8 oz",
@@ -47,20 +47,20 @@
         }
       ],
       "current_deal_title": null,
-      "slug": "moonbow-live-hash-rosin-3-5g-baller"
+      "slug": "northern-terps-jmo-aka-garlic-jelly-live-hash-rosin-3-5g-baller"
     },
     {
-      "id": 236748353,
-      "name": "Tourma: Space Runtz",
+      "id": 236747796,
+      "name": "Tourma: Cheetah Piss",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
-      "genetics": null,
+      "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445503495_space_runtz.JPG",
-      "image_local": "236748353.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445503343_cheetah_piss.JPG",
+      "image_local": "236747796.jpg",
       "prices": [
         {
           "label": "1/8 oz",
@@ -88,7 +88,7 @@
         }
       ],
       "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-space-runtz"
+      "slug": "tourma-cheetah-piss"
     },
     {
       "id": 237544981,
@@ -132,27 +132,27 @@
       "slug": "amber-valley-shatter-1g-alien-piff"
     },
     {
-      "id": 198745874,
-      "name": "Lonely Bones: 5 Mix and Match THC Distillate 1G Screw ON Thread $75",
+      "id": 185784526,
+      "name": "Lonely Bones: Mix and Match Any 5 Cured Resin Penz for $100",
       "category": "Concentrate",
       "edge_category": "Concentrates",
       "top_category": "Concentrates",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 4.8,
-      "reviews_count": 5,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
-      "image_local": "198745874.jpg",
+      "rating": 4.6,
+      "reviews_count": 7,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445786105_5_X_cart_deal_cured_resin_pen.PNG",
+      "image_local": "185784526.jpg",
       "prices": [
         {
           "label": "each",
-          "price": 75.0,
+          "price": 100.0,
           "on_sale": false,
-          "original_price": 75.0
+          "original_price": 100.0
         }
       ],
       "current_deal_title": null,
-      "slug": "lonely-bones-5-mix-and-match-thc-distillate-1g-5-10-thread-75"
+      "slug": "lonely-bones-mix-and-match-any-5-cured-resin-pens-5-for-125"
     },
     {
       "id": 145008363,
@@ -1139,47 +1139,6 @@
       "slug": "tropnana-smalls"
     },
     {
-      "id": 236827361,
-      "name": "(HALF OZ LEFT) *$60oz!* GR Farms: Grape Overload",
-      "category": "Indica",
-      "edge_category": "Flower",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445526311_grape_overload.JPG",
-      "image_local": "236827361.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "60oz-gr-farms-grape-overload"
-    },
-    {
       "id": 236827652,
       "name": "*$60oz!* GR Farms: Lemon Cherry Pie",
       "category": "Indica",
@@ -1549,17 +1508,17 @@
       "slug": "p-l-h-peace-love-harmony-smalls"
     },
     {
-      "id": 236747796,
-      "name": "Tourma: Cheetah Piss",
+      "id": 236748353,
+      "name": "Tourma: Space Runtz",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
-      "genetics": "Hybrid",
+      "genetics": null,
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445503343_cheetah_piss.JPG",
-      "image_local": "236747796.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445503495_space_runtz.JPG",
+      "image_local": "236748353.jpg",
       "prices": [
         {
           "label": "1/8 oz",
@@ -1587,7 +1546,7 @@
         }
       ],
       "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-cheetah-piss"
+      "slug": "tourma-space-runtz"
     },
     {
       "id": 207395282,
@@ -1769,6 +1728,29 @@
       "slug": "tourma-cannabis-gmo-cured-resin-1g-jar"
     },
     {
+      "id": 198745874,
+      "name": "Lonely Bones: 5 Mix and Match THC Distillate 1G Screw ON Thread $75",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.8,
+      "reviews_count": 5,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
+      "image_local": "198745874.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 75.0,
+          "on_sale": false,
+          "original_price": 75.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "lonely-bones-5-mix-and-match-thc-distillate-1g-5-10-thread-75"
+    },
+    {
       "id": 176445949,
       "name": "*New Batch* Lonely Bones Dry Diamonds 14G Baller Jar",
       "category": "Concentrate",
@@ -1819,29 +1801,6 @@
       ],
       "current_deal_title": null,
       "slug": "lonely-bones-mix-any-28-grams-of-cured-resin-for-240"
-    },
-    {
-      "id": 185784526,
-      "name": "Lonely Bones: Mix and Match Any 5 Cured Resin Penz for $100",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.6,
-      "reviews_count": 7,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/437426509_cured_resin_cart.JPG",
-      "image_local": "185784526.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-mix-and-match-any-5-cured-resin-pens-5-for-125"
     },
     {
       "id": 198519091,
@@ -2098,27 +2057,45 @@
       "slug": "wedding-cake-cured-resin-14g-baller"
     },
     {
-      "id": 220254209,
-      "name": "Carbon Fiber Cured Resin 1G",
+      "id": 220446652,
+      "name": "* Only 1 Left* FIFO: Black Maple Live Hash Rosin 3.5G Baller",
       "category": "Concentrate",
-      "edge_category": "Concentrates",
+      "edge_category": "Cold Cure Badder",
       "top_category": "Concentrates",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 5.0,
       "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442879592_super_lemon_haze.JPG",
-      "image_local": "220254209.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442911811_black_maple_live_rosin_8th.JPG",
+      "image_local": "220446652.jpg",
       "prices": [
         {
-          "label": "1 g",
-          "price": 10.0,
+          "label": "1/8 oz",
+          "price": 90.0,
           "on_sale": false,
-          "original_price": 10.0
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
         }
       ],
       "current_deal_title": null,
-      "slug": "super-lemon-haze-cured-resin-1g"
+      "slug": "black-maple-live-hash-rosin-3-5g-baller"
     },
     {
       "id": 223653053,
@@ -2160,47 +2137,6 @@
       ],
       "current_deal_title": null,
       "slug": "in-house-favorite-fifo-orange-mints-live-rosin-3-5g-baller"
-    },
-    {
-      "id": 220446652,
-      "name": "FIFO: Black Maple Live Hash Rosin 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442911811_black_maple_live_rosin_8th.JPG",
-      "image_local": "220446652.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "black-maple-live-hash-rosin-3-5g-baller"
     },
     {
       "id": 198354445,
@@ -2498,47 +2434,6 @@
       "slug": "cap-junky-cured-resin-14g-baller"
     },
     {
-      "id": 233458633,
-      "name": "FIFO: Forbidden Fruit Cake Live Hash Rosin 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442346975_bloodhoney.JPG",
-      "image_local": "233458633.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "fifo-forbidden-fruit-cake-live-hash-rosin-3-5g-baller"
-    },
-    {
       "id": 224725699,
       "name": "Lonely Bones: Alaskan Thunder Fuck 1G THC Distillate Screw On Thread",
       "category": "Concentrate",
@@ -2744,70 +2639,6 @@
       ],
       "current_deal_title": null,
       "slug": "blue-gummies-cured-resin-14g-baller-jar"
-    },
-    {
-      "id": 226905626,
-      "name": "Northern Terps: JMO AKA Garlic Jelly Live Hash Rosin 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443909966_JMO.JPG",
-      "image_local": "226905626.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "northern-terps-jmo-aka-garlic-jelly-live-hash-rosin-3-5g-baller"
-    },
-    {
-      "id": 185336118,
-      "name": "(1 Left!) Blue Zushi Cured Resin 1G",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.8,
-      "reviews_count": 4,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445513367_blue_zushi.JPG",
-      "image_local": "185336118.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "blue-zushi-cured-resin-1g"
     },
     {
       "id": 197733811,
@@ -3105,6 +2936,47 @@
       "slug": "strawberry-milk-1g-thc-distillate-penjamin"
     },
     {
+      "id": 216793820,
+      "name": "Moonbow Live Hash Rosin 3.5G Baller",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442347183_moonbow.JPG",
+      "image_local": "216793820.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "moonbow-live-hash-rosin-3-5g-baller"
+    },
+    {
       "id": 226904823,
       "name": "Norhtern Terps: Aroz Con Leche Live Hash Rosin 3.5G Baller",
       "category": "Concentrate",
@@ -3371,6 +3243,47 @@
       ],
       "current_deal_title": null,
       "slug": "apples-bananas-cured-resin-14g-baller"
+    },
+    {
+      "id": 233458633,
+      "name": "FIFO: Forbidden Fruit Cake Live Hash Rosin 3.5G Baller",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442346975_bloodhoney.JPG",
+      "image_local": "233458633.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "fifo-forbidden-fruit-cake-live-hash-rosin-3-5g-baller"
     },
     {
       "id": 204843226,
@@ -6219,7 +6132,7 @@
       "genetics": null,
       "thc_pct": 0.0,
       "rating": 4.9,
-      "reviews_count": 10,
+      "reviews_count": 11,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212117889.jpg",
       "prices": [
@@ -6563,8 +6476,8 @@
       "top_category": "Vape Pens",
       "genetics": null,
       "thc_pct": 0.0,
-      "rating": 3.9,
-      "reviews_count": 7,
+      "rating": 4.0,
+      "reviews_count": 8,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212118552.jpg",
       "prices": [
@@ -6586,8 +6499,8 @@
       "top_category": "Vape Pens",
       "genetics": "Indica",
       "thc_pct": 0.0,
-      "rating": 3.6,
-      "reviews_count": 7,
+      "rating": 3.8,
+      "reviews_count": 8,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212118034.jpg",
       "prices": [
@@ -7037,29 +6950,6 @@
       ],
       "current_deal_title": null,
       "slug": "northern-terps-blue-zangria-1g-pre-roll-7c71e2c7-c842-4b00-8d15-5753f7463106"
-    },
-    {
-      "id": 236077228,
-      "name": "Northern Terps: Blueberry Lobster 1g Pre Roll",
-      "category": "Preroll",
-      "edge_category": "Joints",
-      "top_category": "Pre-Rolls",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445256953_444622814_Northern_Terp_Preroll.jpeg",
-      "image_local": "236077228.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 6.0,
-          "on_sale": false,
-          "original_price": 6.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "northern-terps-blue-taffy-1g-pre-roll"
     },
     {
       "id": 237543487,
