@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 273,
-    "updated_at": "2026-12-01T21:06:42.852Z",
+    "total_menu_items": 271,
+    "updated_at": "2026-12-02T19:23:00.621Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -484,7 +484,7 @@
     },
     {
       "id": 157893352,
-      "name": "(1 OZ left!) Cannoisseur: SFV Smalls",
+      "name": "(1/2 OZ left!) Cannoisseur: SFV Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -3018,40 +3018,17 @@
       "slug": "strawberry-cough-cured-resin-14g-baller"
     },
     {
-      "id": 211713034,
-      "name": "Tropicana Cookies Cured Resin 1G",
+      "id": 216792958,
+      "name": "Riptide Rush Live Hash Rosin 3.5G Baller",
       "category": "Concentrate",
-      "edge_category": "Concentrates",
+      "edge_category": "Rosin",
       "top_category": "Concentrates",
       "genetics": "Indica",
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445631671_trop_cookies.JPG",
-      "image_local": "211713034.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "sherbdawg-cured-resin-1g"
-    },
-    {
-      "id": 233458633,
-      "name": "*Only 1 Left* FIFO: Forbidden Fruit Cake Live Hash Rosin 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442346975_bloodhoney.JPG",
-      "image_local": "233458633.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442347026_riptide.JPG",
+      "image_local": "216792958.jpg",
       "prices": [
         {
           "label": "1/8 oz",
@@ -3079,7 +3056,30 @@
         }
       ],
       "current_deal_title": null,
-      "slug": "fifo-forbidden-fruit-cake-live-hash-rosin-3-5g-baller"
+      "slug": "riptide-rush-live-hash-rosin-3-5g-baller"
+    },
+    {
+      "id": 211713034,
+      "name": "Tropicana Cookies Cured Resin 1G",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445631671_trop_cookies.JPG",
+      "image_local": "211713034.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "sherbdawg-cured-resin-1g"
     },
     {
       "id": 195351339,
@@ -3617,35 +3617,6 @@
       ],
       "current_deal_title": null,
       "slug": "lonely-bones-gmo-1g-cured-resin-pen-42d918c3-0a50-4f8d-8c02-6c1d4110d576"
-    },
-    {
-      "id": 186584214,
-      "name": "Blue Dream Cured Resin 14G Baller",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.5,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445136137_blue_dream.JPG",
-      "image_local": "186584214.jpg",
-      "prices": [
-        {
-          "label": "1/2 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        },
-        {
-          "label": "1 oz",
-          "price": 200.0,
-          "on_sale": false,
-          "original_price": 200.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "blue-dream-cured-resin-14g-baller"
     },
     {
       "id": 198360042,
@@ -5592,47 +5563,6 @@
       "slug": "peach-rings-1g-cured-resin"
     },
     {
-      "id": 216792958,
-      "name": "Riptide Rush Live Hash Rosin 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Rosin",
-      "top_category": "Concentrates",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442347026_riptide.JPG",
-      "image_local": "216792958.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "riptide-rush-live-hash-rosin-3-5g-baller"
-    },
-    {
       "id": 234837899,
       "name": "Sherbdawg Cured Resin 14g Baller Jar",
       "category": "Concentrate",
@@ -5716,7 +5646,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 4.8,
-      "reviews_count": 93,
+      "reviews_count": 94,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/438274432_r2r.jpg",
       "image_local": "193050080.jpg",
       "prices": [
@@ -6366,7 +6296,7 @@
       "genetics": null,
       "thc_pct": 0.0,
       "rating": 4.8,
-      "reviews_count": 15,
+      "reviews_count": 16,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212118779.jpg",
       "prices": [
