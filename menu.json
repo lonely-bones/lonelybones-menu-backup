@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 273,
-    "updated_at": "2026-12-04T16:22:58.110Z",
+    "total_menu_items": 267,
+    "updated_at": "2026-12-05T16:32:48.472Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -440,47 +440,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "method-maine-wedding-pie-smalls"
-    },
-    {
-      "id": 210992106,
-      "name": "(1oz Left)GR Farms: Gush Mintz Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441189548_Gush_Mintz_new.JPG",
-      "image_local": "210992106.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "g-r-farms-gush-mintz-smalls"
     },
     {
       "id": 182835404,
@@ -1058,7 +1017,7 @@
     },
     {
       "id": 236827652,
-      "name": "*$60oz!* GR Farms: Lemon Cherry Pie",
+      "name": "*1/2 OZ Left* GR Farms: Lemon Cherry Pie",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -5145,29 +5104,6 @@
       "slug": "lonely-bones-super-lemon-haze-1g-thc-distillate-screw-on-thread"
     },
     {
-      "id": 231907739,
-      "name": "Lonely Bones: Super Silver Haze 1G THC Distillate Screw On Thread",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444564370_screw_on_cart.jpg",
-      "image_local": "231907739.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-super-silver-haze-1g-thc-distillate-screw-on-thread-369ed5f8-b780-417c-90b7-f49ff0e448c0"
-    },
-    {
       "id": 185640549,
       "name": "Lonely Bones: SuperBoof 1G Cured Resin Penz",
       "category": "Concentrate",
@@ -5622,29 +5558,6 @@
       ],
       "current_deal_title": null,
       "slug": "cadillac-live-liquid-diamond-mango-haze-x-durban-poison-2g-penjamin"
-    },
-    {
-      "id": 185641461,
-      "name": "Banana Bread | Disposable | 1g",
-      "category": "Concentrate",
-      "edge_category": "Disposable",
-      "top_category": "Vape Pens",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/437426509_cured_resin_cart.JPG",
-      "image_local": "185641461.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 25.0,
-          "on_sale": false,
-          "original_price": 25.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-banana-bread-1g-cured-resin-pen-882a2ebb-8668-4673-81ed-8ea21dcfdbe1"
     },
     {
       "id": 198745134,
@@ -6130,29 +6043,6 @@
       "slug": "lonely-bones-strawnana-1g-thc-distillate-5-10-thread"
     },
     {
-      "id": 198745103,
-      "name": "Sundae Driver | Cartridge | 1g",
-      "category": "Concentrate",
-      "edge_category": "Cartridge",
-      "top_category": "Vape Pens",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
-      "image_local": "198745103.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-sour-razz-1g-thc-distillate-5-10-thread"
-    },
-    {
       "id": 212119054,
       "name": "Cadillac LIVE 2g Disposable - Guava Daquiri (S) x Unicorn Cake (H)",
       "category": "Concentrate",
@@ -6207,7 +6097,7 @@
       "genetics": null,
       "thc_pct": 0.0,
       "rating": 4.9,
-      "reviews_count": 19,
+      "reviews_count": 20,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212117413.jpg",
       "prices": [
@@ -6391,7 +6281,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 4.8,
-      "reviews_count": 94,
+      "reviews_count": 95,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/438274432_r2r.jpg",
       "image_local": "193050080.jpg",
       "prices": [
@@ -6502,52 +6392,6 @@
       ],
       "current_deal_title": null,
       "slug": "northern-terps-mix-and-match-pre-roll-5-pack-25"
-    },
-    {
-      "id": 223559053,
-      "name": "Cannoisseur: Grape Kiss Pre Roll",
-      "category": "Preroll",
-      "edge_category": "Joints",
-      "top_category": "Pre-Rolls",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443456091_canna_pre_rolls.JPG",
-      "image_local": "223559053.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 6.0,
-          "on_sale": false,
-          "original_price": 6.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "cannaseaur-grape-gas-pre-roll"
-    },
-    {
-      "id": 236077268,
-      "name": "Northern Terps: Zafari 1g Pre Roll",
-      "category": "Preroll",
-      "edge_category": "Joints",
-      "top_category": "Pre-Rolls",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445256953_444622814_Northern_Terp_Preroll.jpeg",
-      "image_local": "236077268.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 6.0,
-          "on_sale": false,
-          "original_price": 6.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "northern-terps-lemon-cherry-sherb-1g-pre-roll"
     },
     {
       "id": 223560109,
