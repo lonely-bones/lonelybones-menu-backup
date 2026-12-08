@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 267,
-    "updated_at": "2026-12-07T21:15:29.525Z",
+    "total_menu_items": 268,
+    "updated_at": "2026-12-08T15:55:46.322Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -50,109 +50,91 @@
       "slug": "northern-terps-jmo-aka-garlic-jelly-live-hash-rosin-3-5g-baller"
     },
     {
-      "id": 226706157,
-      "name": "Tourma: Blue Slushie",
+      "id": 216198954,
+      "name": "*New Round!* Koala Tea Grows: Neon Drip Smalls",
       "category": "Indica",
-      "edge_category": "Buds",
+      "edge_category": "Smalls",
       "top_category": "Flower",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445230402_Blue_Slushie_10_28_100.JPG",
-      "image_local": "226706157.jpg",
+      "rating": 5.0,
+      "reviews_count": 10,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442234498_IMG_0681.JPG",
+      "image_local": "216198954.jpg",
       "prices": [
         {
           "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-blue-slushie"
-    },
-    {
-      "id": 237544981,
-      "name": "Amber Valley Shatter 1g - Alien Piff (S)",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445710155_Shatter_for_Holistic.jpeg",
-      "image_local": "237544981.jpg",
-      "prices": [
-        {
-          "label": "1 g",
           "price": 10.0,
           "on_sale": false,
           "original_price": 10.0
         },
         {
           "label": "1/4 oz",
-          "price": 60.0,
+          "price": 20.0,
           "on_sale": false,
-          "original_price": 60.0
+          "original_price": 20.0
         },
         {
           "label": "1/2 oz",
-          "price": 100.0,
+          "price": 40.0,
           "on_sale": false,
-          "original_price": 100.0
+          "original_price": 40.0
         },
         {
           "label": "1 oz",
-          "price": 180.0,
+          "price": 80.0,
           "on_sale": false,
-          "original_price": 180.0
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "koala-tea-grows-neon-drip-smalls"
+    },
+    {
+      "id": 185242947,
+      "name": "Lonely Bones: (BULK) 20 Packs of 50MG Distillate Assorted Gummies 500MG Per",
+      "category": "Edible",
+      "edge_category": "Gummies",
+      "top_category": "Edibles",
+      "genetics": null,
+      "thc_pct": 50.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922600_20_mg_disty_edi.jpg",
+      "image_local": "185242947.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 240.0,
+          "on_sale": false,
+          "original_price": 240.0
         }
       ],
       "current_deal_title": null,
-      "slug": "amber-valley-shatter-1g-alien-piff"
+      "slug": "lonely-bones-bulk-20-packs-of-50mg-distillate-assorted-gummies-500mg-per-packs"
     },
     {
-      "id": 185784526,
-      "name": "Lonely Bones: Mix and Match Any 5 Cured Resin Penz for $100",
+      "id": 186966387,
+      "name": "Lonely Bones: Mix and Mach 50 Cured Resin Penz 1g $15 each!",
       "category": "Concentrate",
       "edge_category": "Concentrates",
       "top_category": "Concentrates",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 4.6,
-      "reviews_count": 7,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445786105_5_X_cart_deal_cured_resin_pen.PNG",
-      "image_local": "185784526.jpg",
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/437426509_cured_resin_cart.JPG",
+      "image_local": "186966387.jpg",
       "prices": [
         {
           "label": "each",
-          "price": 100.0,
+          "price": 750.0,
           "on_sale": false,
-          "original_price": 100.0
+          "original_price": 750.0
         }
       ],
       "current_deal_title": null,
-      "slug": "lonely-bones-mix-and-match-any-5-cured-resin-pens-5-for-125"
+      "slug": "lonely-bones-sequoia-strawberry-cured-resin-pen"
     },
     {
       "id": 145008363,
@@ -319,6 +301,47 @@
       "slug": "purple-ice-water-smalls"
     },
     {
+      "id": 226706157,
+      "name": "Tourma: Blue Slushie",
+      "category": "Indica",
+      "edge_category": "Buds",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445230402_Blue_Slushie_10_28_100.JPG",
+      "image_local": "226706157.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 50.0,
+          "on_sale": false,
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "tourma-blue-slushie"
+    },
+    {
       "id": 184388988,
       "name": "*NEW!* Koala Tea Grows: Tortuga Smalls",
       "category": "Indica",
@@ -367,8 +390,8 @@
       "top_category": "Flower",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
+      "rating": 3.0,
+      "reviews_count": 1,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444640606_NEW_Wedding_Pieeeee.JPG",
       "image_local": "159392442.jpg",
       "prices": [
@@ -524,6 +547,47 @@
       "slug": "fifo-miracle-mints-smalls"
     },
     {
+      "id": 233221395,
+      "name": "Northern Terps: Death Kiss (Dantes Inferno x Frosted Flakes)",
+      "category": "Indica",
+      "edge_category": "Buds",
+      "top_category": "Flower",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444762607_death_kiss.JPG",
+      "image_local": "233221395.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 50.0,
+          "on_sale": false,
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "northern-terps-death-kiss-dantes-inferno-x-frosted-flakes"
+    },
+    {
       "id": 234723617,
       "name": "Tourma : Durban Poison",
       "category": "Indica",
@@ -563,47 +627,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "wild-nose-tourma-durban-poison"
-    },
-    {
-      "id": 234522023,
-      "name": "*1/2 OZ Left* GR Farms: Tropicana Cookies Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977051_Tropicana_Cookies_60.JPG",
-      "image_local": "234522023.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "60-oz-gr-farms-tropicana-cookies-smalls"
     },
     {
       "id": 227762150,
@@ -768,47 +791,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "living-matter-king-louis-smalls"
-    },
-    {
-      "id": 233221395,
-      "name": "Northern Terps: Death Kiss (Dantes Inferno x Frosted Flakes)",
-      "category": "Indica",
-      "edge_category": "Buds",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444762607_death_kiss.JPG",
-      "image_local": "233221395.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "northern-terps-death-kiss-dantes-inferno-x-frosted-flakes"
     },
     {
       "id": 233662035,
@@ -1737,6 +1719,29 @@
       ],
       "current_deal_title": null,
       "slug": "dry-diamonds-14g-baller-jar"
+    },
+    {
+      "id": 185784526,
+      "name": "Lonely Bones: Mix and Match Any 5 Cured Resin Penz for $100",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.6,
+      "reviews_count": 7,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445786105_5_X_cart_deal_cured_resin_pen.PNG",
+      "image_local": "185784526.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "lonely-bones-mix-and-match-any-5-cured-resin-pens-5-for-125"
     },
     {
       "id": 161559350,
@@ -2843,29 +2848,6 @@
       "slug": "lonely-bones-ghost-train-haze-1g-thc-distillate-screw-on-thread"
     },
     {
-      "id": 186966387,
-      "name": "Lonely Bones: Mix and Mach 50 Cured Resin Penz 1g $15 each!",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/437426509_cured_resin_cart.JPG",
-      "image_local": "186966387.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 750.0,
-          "on_sale": false,
-          "original_price": 750.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-sequoia-strawberry-cured-resin-pen"
-    },
-    {
       "id": 208617701,
       "name": "Lonely Bones: Strawberry Milk 1G THC Distillate Penjamin",
       "category": "Concentrate",
@@ -3717,29 +3699,6 @@
       "slug": "fifo-forbidden-cake-live-rosin"
     },
     {
-      "id": 167362321,
-      "name": "*1 Left* Papaya Cured Resin 1G",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445513373_papaya.JPG",
-      "image_local": "167362321.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-papaya-cured-resin-1g"
-    },
-    {
       "id": 231406061,
       "name": "*Employee Favorite* FIFO: Orange Mints Live Rosin 1G",
       "category": "Concentrate",
@@ -3802,6 +3761,47 @@
       ],
       "current_deal_title": null,
       "slug": "point-break-live-hash-rosin-3-5g-baller"
+    },
+    {
+      "id": 237544981,
+      "name": "Amber Valley Shatter 1g - Alien Piff (S)",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Sativa",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445710155_Shatter_for_Holistic.jpeg",
+      "image_local": "237544981.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        },
+        {
+          "label": "1 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "amber-valley-shatter-1g-alien-piff"
     },
     {
       "id": 237545097,
@@ -3925,6 +3925,29 @@
       ],
       "current_deal_title": null,
       "slug": "amber-valley-shatter-1g-tang-punch-s"
+    },
+    {
+      "id": 238409240,
+      "name": "Apple Fritter 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445907011_apple_fritter.JPG",
+      "image_local": "238409240.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "apple-fritter-1g-cured-resin"
     },
     {
       "id": 229854941,
@@ -5603,6 +5626,35 @@
       "slug": "tricho-jordan-cured-resin-14g-baller"
     },
     {
+      "id": 205628900,
+      "name": "Wedding Cake 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445907047_wedding_cake.JPG",
+      "image_local": "205628900.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "wedding-cake-1g-cured-resin"
+    },
+    {
       "id": 193050080,
       "name": "Lonely Bones: Ready to Roll",
       "category": "Indica",
@@ -6826,29 +6878,6 @@
       ],
       "current_deal_title": null,
       "slug": "lonely-bones-bulk-20-packs-of-10mg-distillate-assorted-gummies-100mg-per-packs"
-    },
-    {
-      "id": 185242947,
-      "name": "Lonely Bones: (BULK) 20 Packs of 50MG Distillate Assorted Gummies 500MG Per",
-      "category": "Edible",
-      "edge_category": "Gummies",
-      "top_category": "Edibles",
-      "genetics": null,
-      "thc_pct": 50.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922600_20_mg_disty_edi.jpg",
-      "image_local": "185242947.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 240.0,
-          "on_sale": false,
-          "original_price": 240.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-bulk-20-packs-of-50mg-distillate-assorted-gummies-500mg-per-packs"
     },
     {
       "id": 185243248,
