@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 269,
-    "updated_at": "2026-12-09T18:42:17.823Z",
+    "total_menu_items": 272,
+    "updated_at": "2026-12-11T22:10:52.946Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -58,7 +58,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 5.0,
-      "reviews_count": 10,
+      "reviews_count": 11,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442234498_IMG_0681.JPG",
       "image_local": "216198954.jpg",
       "prices": [
@@ -138,7 +138,7 @@
     },
     {
       "id": 145008363,
-      "name": "*Fresh Batch!* Tourma Cannabis: GMO",
+      "name": "Tourma Cannabis: GMO",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -227,7 +227,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 4.9,
-      "reviews_count": 9,
+      "reviews_count": 10,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442596694_dosi.JPG",
       "image_local": "207771314.jpg",
       "prices": [
@@ -301,6 +301,47 @@
       "slug": "purple-ice-water-smalls"
     },
     {
+      "id": 213495274,
+      "name": "*60/OZ!* GR Farms: Trop Cherry Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.7,
+      "reviews_count": 6,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441715771_Trop_Cherry.JPG",
+      "image_local": "213495274.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "g-r-farms-trop-cherry-smalls"
+    },
+    {
       "id": 226706157,
       "name": "Tourma: Blue Slushie",
       "category": "Indica",
@@ -342,8 +383,49 @@
       "slug": "tourma-blue-slushie"
     },
     {
+      "id": 210992006,
+      "name": "*60/OZ!* GR Farms : SUPER BOOF",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977379_Pink_Guava_60.JPG",
+      "image_local": "210992006.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "g-r-farms-zoap-smalls"
+    },
+    {
       "id": 184388988,
-      "name": "*NEW!* Koala Tea Grows: Tortuga Smalls",
+      "name": "Koala Tea Grows: Tortuga Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -711,6 +793,88 @@
       "slug": "g-r-farms-gg4-x-dosido-smalls"
     },
     {
+      "id": 214212811,
+      "name": "*$60/OZ* GR Farms: McFlurry Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441855809_Mcflurry.JPG",
+      "image_local": "214212811.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "g-r-farms-mcflurry-smalls"
+    },
+    {
+      "id": 235903842,
+      "name": "*Fire* Living Matter : King Louis Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445230319_King_Louis_10_28.JPG",
+      "image_local": "235903842.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 40.0,
+          "on_sale": false,
+          "original_price": 40.0
+        },
+        {
+          "label": "1 oz",
+          "price": 80.0,
+          "on_sale": false,
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "living-matter-king-louis-smalls"
+    },
+    {
       "id": 236153868,
       "name": "Frozen Bag Smalls",
       "category": "Indica",
@@ -752,49 +916,8 @@
       "slug": "frozen-bag-smalls"
     },
     {
-      "id": 235903842,
-      "name": "Living Matter : King Louis Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445230319_King_Louis_10_28.JPG",
-      "image_local": "235903842.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "living-matter-king-louis-smalls"
-    },
-    {
       "id": 233622090,
-      "name": "Tropnana Smalls",
+      "name": "*1/2 Ounce Left* Tropnana Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -875,49 +998,8 @@
       "slug": "native-relief-garlic-breath-smalls"
     },
     {
-      "id": 237562538,
-      "name": "Gas Apple Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 4.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445713965_Gas_Apple_11_24.JPG",
-      "image_local": "237562538.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "gas-apple-smalls"
-    },
-    {
       "id": 227362123,
-      "name": "GR Farms: Animal Mints x Kush Mints Smalls",
+      "name": "*60/OZ*! GR Farms: Animal Mints x Kush Mints Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -999,7 +1081,7 @@
     },
     {
       "id": 238382501,
-      "name": "Alein Dawg Smalls",
+      "name": "Alien Dawg Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -1204,7 +1286,7 @@
     },
     {
       "id": 237562770,
-      "name": "Ludens Smalls",
+      "name": "Ludens Smalls (Honey Banana X Sherbanger)",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -1286,7 +1368,7 @@
     },
     {
       "id": 238485565,
-      "name": "Northern Terps: Currency",
+      "name": "Northern Terps: Currency (Blue Power X Runtz)",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -1327,7 +1409,7 @@
     },
     {
       "id": 238486188,
-      "name": "Northern Terps: War Paint",
+      "name": "Northern Terps: War Paint (Miracle Grow X RudeBoi OG)",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -1447,47 +1529,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "queen-hippo-smalls-fatso-x-animal-cookies"
-    },
-    {
-      "id": 236748353,
-      "name": "Tourma: Space Runtz",
-      "category": "Indica",
-      "edge_category": "Flower",
-      "top_category": "Flower",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445503495_space_runtz.JPG",
-      "image_local": "236748353.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-space-runtz"
     },
     {
       "id": 207395282,
@@ -1954,7 +1995,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 5.0,
-      "reviews_count": 1,
+      "reviews_count": 2,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
       "image_local": "198745092.jpg",
       "prices": [
@@ -2134,7 +2175,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 4.8,
-      "reviews_count": 4,
+      "reviews_count": 5,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
       "image_local": "198745227.jpg",
       "prices": [
@@ -2149,31 +2190,8 @@
       "slug": "lonely-bones-birthday-cake-1g-thc-distillate-5-10-thread"
     },
     {
-      "id": 212121141,
-      "name": "Cadillac: Live Liquid Diamond Assorted FIVE pack 2G Penjamin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441440750_Assorted_Image_for_Caddy.jpg",
-      "image_local": "212121141.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 200.0,
-          "on_sale": false,
-          "original_price": 200.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "cadillac-live-liquid-diamond-assorted-five-pack-2g-penjamin"
-    },
-    {
       "id": 236552847,
-      "name": "IPK/MegaRaw Zkittles x Sour Dubb Live Hash Roisn 3.5G Baller",
+      "name": "*1 Left* IPK/MegaRaw Zkittles x Sour Dubb Live Hash Roisn 3.5G Baller",
       "category": "Concentrate",
       "edge_category": "Cold Cure Badder",
       "top_category": "Concentrates",
@@ -2211,6 +2229,29 @@
       ],
       "current_deal_title": null,
       "slug": "ipk-megaraw-zkittles-x-sour-dubb-live-hash-roisn-3-5g-baller"
+    },
+    {
+      "id": 212121141,
+      "name": "Cadillac: Live Liquid Diamond Assorted FIVE pack 2G Penjamin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441440750_Assorted_Image_for_Caddy.jpg",
+      "image_local": "212121141.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 200.0,
+          "on_sale": false,
+          "original_price": 200.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "cadillac-live-liquid-diamond-assorted-five-pack-2g-penjamin"
     },
     {
       "id": 187039534,
@@ -2518,6 +2559,35 @@
       "slug": "lonely-bones-candyland-1g-cured-resin-pen"
     },
     {
+      "id": 207912876,
+      "name": "Mule Fuel Cured Resin 14G Baller",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/440544876_black_cherry_punch_new.JPG",
+      "image_local": "207912876.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        },
+        {
+          "label": "1 oz",
+          "price": 200.0,
+          "on_sale": false,
+          "original_price": 200.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "mule-fuel-cured-resin-14g-baller"
+    },
+    {
       "id": 188934153,
       "name": "Pink Starburst 14g Cured Resin Baller Jar",
       "category": "Concentrate",
@@ -2692,47 +2762,6 @@
       "slug": "ipk-megaraw-papaya-live-hash-roisn-3-5g-baller"
     },
     {
-      "id": 236547943,
-      "name": "IPK/MegaRaw Rambo (Headband x Giesel) Live Hash Roisn 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445435106_rambo3.5.JPG",
-      "image_local": "236547943.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "ipk-megaraw-rambo-headband-x-giesel-live-hash-roisn-3-5g-baller"
-    },
-    {
       "id": 224657299,
       "name": "Lonely Bones: Blue Dream 1G THC Distillate Screw On Thread",
       "category": "Concentrate",
@@ -2823,6 +2852,29 @@
       ],
       "current_deal_title": null,
       "slug": "lonely-bones-ghost-train-haze-1g-thc-distillate-screw-on-thread"
+    },
+    {
+      "id": 208617574,
+      "name": "Lonely Bones: Skittlez 1G THC Distillate Penjamin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": null,
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922925_singledispo.jpg",
+      "image_local": "208617574.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "green-crack-1g-thc-distillate-penjamin"
     },
     {
       "id": 208617701,
@@ -3105,6 +3157,58 @@
       "slug": "sherbdawg-cured-resin-1g"
     },
     {
+      "id": 223154452,
+      "name": "*1 Left* Rotten Peaches Cured Resin 14G Baller Jar",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443400795_blue_cookies.JPG",
+      "image_local": "223154452.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "blue-cookies-cured-resin-14g-baller-jar"
+    },
+    {
+      "id": 211796555,
+      "name": "*2 Left* Wedding Pie Cured Resin 14G Baller",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442370110_IMG_1983.JPG",
+      "image_local": "211796555.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        },
+        {
+          "label": "1 oz",
+          "price": 200.0,
+          "on_sale": false,
+          "original_price": 200.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "purple-ice-water-cured-resin-14g-baller"
+    },
+    {
       "id": 181551205,
       "name": "Apples & Bananas Cured Resin 14G Baller",
       "category": "Concentrate",
@@ -3132,6 +3236,35 @@
       ],
       "current_deal_title": null,
       "slug": "apples-bananas-cured-resin-14g-baller"
+    },
+    {
+      "id": 223154409,
+      "name": "Cap Junky Cured Resin 14G Baller Jar",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443400784_bolo_runtz_cured.JPG",
+      "image_local": "223154409.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        },
+        {
+          "label": "1 oz",
+          "price": 200.0,
+          "on_sale": false,
+          "original_price": 200.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "bolo-runtz-cured-resin-14g-baller-jar"
     },
     {
       "id": 229826566,
@@ -3207,6 +3340,29 @@
       ],
       "current_deal_title": null,
       "slug": "grape-ape-cured-resin-1g"
+    },
+    {
+      "id": 198286331,
+      "name": "Ghost Train Haze Cured Resin 14G Baller Jar",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/438866350_Fiji_Applez_14G.JPG",
+      "image_local": "198286331.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "fiji-applez-cured-resin-14g-baller-jar"
     },
     {
       "id": 220446771,
@@ -3440,6 +3596,29 @@
       "slug": "lonely-bones-cherry-pie-1g-thc-distillate-disposable"
     },
     {
+      "id": 198360429,
+      "name": "Lonely Bones: Forbidden Fruit 1G THC Distillate Penjamin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922925_singledispo.jpg",
+      "image_local": "198360429.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "lonely-bones-forbidden-fruit-1g-thc-distillate-disposable"
+    },
+    {
       "id": 224648777,
       "name": "Lonely Bones: Fruity Pebbles 1G THC Distillate Screw On Thread",
       "category": "Concentrate",
@@ -3532,29 +3711,6 @@
       "slug": "lonely-bones-strawberry-cough-1g-thc-distillate-penjamin"
     },
     {
-      "id": 223154452,
-      "name": "Rotten Peaches Cured Resin 14G Baller Jar",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443400795_blue_cookies.JPG",
-      "image_local": "223154452.jpg",
-      "prices": [
-        {
-          "label": "1/2 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "blue-cookies-cured-resin-14g-baller-jar"
-    },
-    {
       "id": 152085741,
       "name": "Super Boof Cherry Cured Resin 14G Baller Jar",
       "category": "Concentrate",
@@ -3582,35 +3738,6 @@
       ],
       "current_deal_title": null,
       "slug": "eclipse-farms-super-boof-cured-resin-14g"
-    },
-    {
-      "id": 211796555,
-      "name": "Wedding Pie Cured Resin 14G Baller",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442370110_IMG_1983.JPG",
-      "image_local": "211796555.jpg",
-      "prices": [
-        {
-          "label": "1/2 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        },
-        {
-          "label": "1 oz",
-          "price": 200.0,
-          "on_sale": false,
-          "original_price": 200.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "purple-ice-water-cured-resin-14g-baller"
     },
     {
       "id": 185641039,
@@ -3705,6 +3832,35 @@
       "slug": "fifo-forbidden-cake-live-rosin"
     },
     {
+      "id": 213498278,
+      "name": "*1 Left* Triangle Kush Cured Resin 14G Baller",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441716348_Tricho_Jordan.JPG",
+      "image_local": "213498278.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        },
+        {
+          "label": "1 oz",
+          "price": 200.0,
+          "on_sale": false,
+          "original_price": 200.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "tricho-jordan-cured-resin-14g-baller"
+    },
+    {
       "id": 231406061,
       "name": "*Employee Favorite* FIFO: Orange Mints Live Rosin 1G",
       "category": "Concentrate",
@@ -3726,47 +3882,6 @@
       ],
       "current_deal_title": null,
       "slug": "fifo-orange-mints-live-rosin-1g"
-    },
-    {
-      "id": 216792358,
-      "name": "*NEW!* FIFO: Point Break Live Hash Rosin 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442346909_pointbreak.JPG",
-      "image_local": "216792358.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "point-break-live-hash-rosin-3-5g-baller"
     },
     {
       "id": 237544981,
@@ -4169,29 +4284,6 @@
       "slug": "honey-banana-live-rosin-1g"
     },
     {
-      "id": 236551909,
-      "name": "IPK/MegaRaw Zkittles x Sour Dubb Live Hash Roisn 1G",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445436501_sour_dub1g.JPG",
-      "image_local": "236551909.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 35.0,
-          "on_sale": false,
-          "original_price": 35.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "ipk-megaraw-zkittles-x-sour-dubb-live-hash-roisn-1g"
-    },
-    {
       "id": 207409399,
       "name": "Lonely Bones: Apple Fritter 1G THC Distillate Penjamin",
       "category": "Concentrate",
@@ -4282,6 +4374,29 @@
       ],
       "current_deal_title": null,
       "slug": "lonely-bones-banana-cream-1g-thc-distillate-penjamin"
+    },
+    {
+      "id": 198360637,
+      "name": "Lonely Bones: Banana Pudding 1G THC Distillate Penjamin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442922925_singledispo.jpg",
+      "image_local": "198360637.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "lonely-bones-banana-pudding-1g-thc-distillate-disposable"
     },
     {
       "id": 236035941,
@@ -5562,35 +5677,6 @@
       "slug": "tourma-cannabis-kush-mints-x-the-soap-live-rosin-1g"
     },
     {
-      "id": 213498278,
-      "name": "Triangle Kush Cured Resin 14G Baller",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441716348_Tricho_Jordan.JPG",
-      "image_local": "213498278.jpg",
-      "prices": [
-        {
-          "label": "1/2 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        },
-        {
-          "label": "1 oz",
-          "price": 200.0,
-          "on_sale": false,
-          "original_price": 200.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "tricho-jordan-cured-resin-14g-baller"
-    },
-    {
       "id": 205628900,
       "name": "Wedding Cake 1g Cured Resin",
       "category": "Concentrate",
@@ -6155,6 +6241,29 @@
       "slug": "lonely-bones-strawnana-1g-thc-distillate-5-10-thread"
     },
     {
+      "id": 221998026,
+      "name": "Cadillac LIVE 2g Disposable - Black Cherry Gelato (I) x Blue Runtz (I)",
+      "category": "Concentrate",
+      "edge_category": "Disposable",
+      "top_category": "Vape Pens",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 5,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
+      "image_local": "221998026.jpg",
+      "prices": [
+        {
+          "label": "2 g",
+          "price": 45.0,
+          "on_sale": false,
+          "original_price": 45.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "cadillac-live-2g-liquid-diamond-switch-black-cherry-gelato-x-blue-runtz"
+    },
+    {
       "id": 212119054,
       "name": "Cadillac LIVE 2g Disposable - Guava Daquiri (S) x Unicorn Cake (H)",
       "category": "Concentrate",
@@ -6291,29 +6400,6 @@
       ],
       "current_deal_title": null,
       "slug": "cadillac-live-liquid-diamond-papaya-pie-x-blueberry-gelato-2g-penjamin"
-    },
-    {
-      "id": 224684951,
-      "name": "Animal Cookies | Cartridge | 1g",
-      "category": "Concentrate",
-      "edge_category": "Cartridge",
-      "top_category": "Vape Pens",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
-      "image_local": "224684951.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-animal-cookies-1g-thc-distillate-screw-on-thread"
     },
     {
       "id": 224684981,
@@ -6544,29 +6630,6 @@
       ],
       "current_deal_title": null,
       "slug": "cannaseaur-sour-g-pre-roll"
-    },
-    {
-      "id": 235323996,
-      "name": "Cannoisseur: Stuffed Cherries 1g pre roll",
-      "category": "Preroll",
-      "edge_category": "Joints",
-      "top_category": "Pre-Rolls",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445131079_443456091_canna_pre_rolls.jpeg",
-      "image_local": "235323996.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 6.0,
-          "on_sale": false,
-          "original_price": 6.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "cannoisseur-stuffed-cherries-1g-pre-roll"
     },
     {
       "id": 233941425,
