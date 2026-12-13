@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 272,
-    "updated_at": "2026-12-12T19:20:14.217Z",
+    "total_menu_items": 266,
+    "updated_at": "2026-12-12T18:31:28.060Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -629,47 +629,6 @@
       "slug": "koala-tea-farms-toe-cheese-smalls"
     },
     {
-      "id": 232423416,
-      "name": "Strawberries & Cream Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445230356_Peak_Punch_10_28.JPG",
-      "image_local": "232423416.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "strawberries-cream-smalls"
-    },
-    {
       "id": 208527160,
       "name": "*1 OZ Left* FIFO: Miracle Mints Smalls",
       "category": "Indica",
@@ -875,47 +834,6 @@
       "slug": "g-r-farms-face-off-smalls"
     },
     {
-      "id": 214212811,
-      "name": "*$60/OZ* GR Farms: McFlurry Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441855809_Mcflurry.JPG",
-      "image_local": "214212811.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "g-r-farms-mcflurry-smalls"
-    },
-    {
       "id": 235903842,
       "name": "*Fire* Living Matter : King Louis Smalls",
       "category": "Indica",
@@ -955,47 +873,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "living-matter-king-louis-smalls"
-    },
-    {
-      "id": 233221395,
-      "name": "*Half OZ Left* Northern Terps: Death Kiss (Dantes Inferno x Frosted Flakes)",
-      "category": "Indica",
-      "edge_category": "Buds",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444762607_death_kiss.JPG",
-      "image_local": "233221395.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "northern-terps-death-kiss-dantes-inferno-x-frosted-flakes"
     },
     {
       "id": 236153868,
@@ -1242,47 +1119,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "guzzle-berry-smalls"
-    },
-    {
-      "id": 233661964,
-      "name": "*1/2 OZ Left* Jet Fuel OG Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444836136_Jetfuel_OG.JPG",
-      "image_local": "233661964.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "jet-fuel-og-smalls"
     },
     {
       "id": 238382501,
@@ -2119,47 +1955,6 @@
       ],
       "current_deal_title": null,
       "slug": "in-house-favorite-fifo-orange-mints-live-rosin-3-5g-baller"
-    },
-    {
-      "id": 236552847,
-      "name": "*1 Left* IPK/MegaRaw Zkittles x Sour Dubb Live Hash Roisn 3.5G Baller",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445436861_z_dubb3.5.JPG",
-      "image_local": "236552847.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "ipk-megaraw-zkittles-x-sour-dubb-live-hash-roisn-3-5g-baller"
     },
     {
       "id": 198354445,
@@ -3196,35 +2991,6 @@
       ],
       "current_deal_title": null,
       "slug": "sherbdawg-cured-resin-1g"
-    },
-    {
-      "id": 211796555,
-      "name": "*1 Left* Wedding Pie Cured Resin 14G Baller",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442370110_IMG_1983.JPG",
-      "image_local": "211796555.jpg",
-      "prices": [
-        {
-          "label": "1/2 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        },
-        {
-          "label": "1 oz",
-          "price": 200.0,
-          "on_sale": false,
-          "original_price": 200.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "purple-ice-water-cured-resin-14g-baller"
     },
     {
       "id": 181551205,
