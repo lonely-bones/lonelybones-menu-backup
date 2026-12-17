@@ -1654,7 +1654,7 @@
       "genetics": null,
       "thc_pct": 0.0,
       "rating": 4.6,
-      "reviews_count": 27,
+      "reviews_count": 28,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/431691458_GMO_1G.jpg",
       "image_local": "157916459.jpg",
       "prices": [
@@ -2496,7 +2496,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 5.0,
-      "reviews_count": 1,
+      "reviews_count": 2,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445039974_smarties.JPG",
       "image_local": "234837840.jpg",
       "prices": [
@@ -2993,6 +2993,29 @@
       "slug": "sherbdawg-cured-resin-1g"
     },
     {
+      "id": 238409240,
+      "name": "Apple Fritter 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445907011_apple_fritter.JPG",
+      "image_local": "238409240.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "apple-fritter-1g-cured-resin"
+    },
+    {
       "id": 181551205,
       "name": "Apples & Bananas Cured Resin 14G Baller",
       "category": "Concentrate",
@@ -3149,6 +3172,35 @@
       "slug": "fiji-applez-cured-resin-14g-baller-jar"
     },
     {
+      "id": 239134103,
+      "name": "Gorilla Glue 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446026724_gorilla_glue.JPG",
+      "image_local": "239134103.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "gorilla-glue-1g-cured-resin"
+    },
+    {
       "id": 211333318,
       "name": "Grape Candy Live Rosin 1G",
       "category": "Concentrate",
@@ -3221,7 +3273,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 5.0,
-      "reviews_count": 4,
+      "reviews_count": 5,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444280879_IMG_4301.JPG",
       "image_local": "229826971.jpg",
       "prices": [
@@ -3234,6 +3286,35 @@
       ],
       "current_deal_title": null,
       "slug": "strawberry-pop-tart-cured-resin-1g"
+    },
+    {
+      "id": 239134096,
+      "name": "Kush Mints 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446026720_kush_mints_1g_.JPG",
+      "image_local": "239134096.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "kush-mints-1g-cured-resin"
     },
     {
       "id": 151216142,
@@ -3547,6 +3628,35 @@
       "slug": "eclipse-farms-super-boof-cured-resin-14g"
     },
     {
+      "id": 205628900,
+      "name": "Wedding Cake 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445907047_wedding_cake.JPG",
+      "image_local": "205628900.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "wedding-cake-1g-cured-resin"
+    },
+    {
       "id": 185641039,
       "name": "Lonely Bones: GMO 1G Cured Resin Penz",
       "category": "Concentrate",
@@ -3855,29 +3965,6 @@
       "slug": "amber-valley-shatter-1g-tang-punch-s"
     },
     {
-      "id": 238409240,
-      "name": "Apple Fritter 1g Cured Resin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445907011_apple_fritter.JPG",
-      "image_local": "238409240.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "apple-fritter-1g-cured-resin"
-    },
-    {
       "id": 229854941,
       "name": "Blood Honey Cured Resin 14G",
       "category": "Concentrate",
@@ -4092,35 +4179,6 @@
       "slug": "blueberry-punch-live-rosin-1g"
     },
     {
-      "id": 239134103,
-      "name": "Gorilla Glue 1g Cured Resin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446026724_gorilla_glue.JPG",
-      "image_local": "239134103.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "gorilla-glue-1g-cured-resin"
-    },
-    {
       "id": 211334278,
       "name": "Honey Banana Live Rosin 1G",
       "category": "Concentrate",
@@ -4142,35 +4200,6 @@
       ],
       "current_deal_title": null,
       "slug": "honey-banana-live-rosin-1g"
-    },
-    {
-      "id": 239134096,
-      "name": "Kush Mints 1g Cured Resin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446026720_kush_mints_1g_.JPG",
-      "image_local": "239134096.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "kush-mints-1g-cured-resin"
     },
     {
       "id": 207409399,
@@ -5564,35 +5593,6 @@
       ],
       "current_deal_title": null,
       "slug": "tourma-cannabis-kush-mints-x-the-soap-live-rosin-1g"
-    },
-    {
-      "id": 205628900,
-      "name": "Wedding Cake 1g Cured Resin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445907047_wedding_cake.JPG",
-      "image_local": "205628900.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "wedding-cake-1g-cured-resin"
     },
     {
       "id": 193050080,
