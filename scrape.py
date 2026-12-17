@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 import os
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -27,13 +28,15 @@ SLUG = "lonely-bones"
 API = f"https://api-g.weedmaps.com/discovery/v1/listings/dispensaries/{SLUG}/menu_items"
 LISTING_API = f"https://api-g.weedmaps.com/discovery/v1/listings/dispensaries/{SLUG}"
 PAGE_SIZE = 50
+# A browser User-Agent is intermittently answered 406 on menu pages.
+# A plain client name is accepted consistently.
 HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-    ),
+    "User-Agent": "lonelybones-menu-backup/1.0",
     "Accept": "application/json",
 }
+# One 406 used to fail the whole nightly run. Retry that and transient 5xx.
+_RETRY_STATUSES = frozenset({406, 500, 502, 503, 504})
+_MAX_ATTEMPTS = 4
 
 OUT_DIR = Path(__file__).parent
 IMG_DIR = OUT_DIR / "images"
@@ -59,9 +62,24 @@ ORDER = ["Flower", "Pre-Rolls", "Concentrates", "Vape", "Edibles",
 # ---------- HTTP ----------
 
 def http_get(url: str, *, timeout: float = 30.0) -> bytes:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    attempt = 1
+    while True:
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            exc.close()
+            if exc.code not in _RETRY_STATUSES or attempt >= _MAX_ATTEMPTS:
+                raise
+            delay = 2 ** (attempt - 1)
+            print(
+                f"  ! HTTP {exc.code} (attempt {attempt}/{_MAX_ATTEMPTS}), "
+                f"retrying in {delay}s",
+                flush=True,
+            )
+            time.sleep(delay)
+            attempt += 1
 
 
 def fetch_page(page: int) -> dict:
