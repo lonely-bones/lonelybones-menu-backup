@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 269,
-    "updated_at": "2026-12-16T21:17:46.480Z",
+    "total_menu_items": 267,
+    "updated_at": "2026-12-18T14:24:26.063Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -835,7 +835,7 @@
     },
     {
       "id": 227351724,
-      "name": "*$60/OZ* GR Farms: GG4 X Dosido Smalls",
+      "name": "*1 OZ Left* GR Farms: GG4 X Dosido Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -917,7 +917,7 @@
     },
     {
       "id": 235903842,
-      "name": "*Fire* Living Matter : King Louis Smalls",
+      "name": "*1 OZ Left* Living Matter : King Louis Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -1121,47 +1121,6 @@
       "slug": "guzzle-berry-smalls"
     },
     {
-      "id": 233661834,
-      "name": "*HALF OZ LEFT!* Banana Taffy Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444836114_Banana_Taffy.JPG",
-      "image_local": "233661834.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "banana-taffy-smalls"
-    },
-    {
       "id": 238382501,
       "name": "Alien Dawg Smalls",
       "category": "Indica",
@@ -1327,7 +1286,7 @@
     },
     {
       "id": 238485565,
-      "name": "Northern Terps: Currency (Blue Power X Runtz)",
+      "name": "Northern Terps: Currency (Blue Power \u00d7 Runtz) \u00d7 Sourdough #1",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -2993,6 +2952,29 @@
       "slug": "sherbdawg-cured-resin-1g"
     },
     {
+      "id": 229826566,
+      "name": "*1 Left* Forbidden Fruit Cured Resin 1G",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444280846_trop_candy.JPG",
+      "image_local": "229826566.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "trop-candy-cured-resin-1g-ba209190-0a28-4235-878c-9f7446da1bbd"
+    },
+    {
       "id": 238409240,
       "name": "Apple Fritter 1g Cured Resin",
       "category": "Concentrate",
@@ -3072,29 +3054,6 @@
       ],
       "current_deal_title": null,
       "slug": "bolo-runtz-cured-resin-14g-baller-jar"
-    },
-    {
-      "id": 229826566,
-      "name": "Forbidden Fruit Cured Resin 1G",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444280846_trop_candy.JPG",
-      "image_local": "229826566.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "trop-candy-cured-resin-1g-ba209190-0a28-4235-878c-9f7446da1bbd"
     },
     {
       "id": 219576681,
@@ -7186,29 +7145,6 @@
       ],
       "current_deal_title": null,
       "slug": "northern-terps-infused-pre-roll-blood-money-x-black-spritzer-cured-resin"
-    },
-    {
-      "id": 229862996,
-      "name": "Northern Terps: Infused Pre Roll Pie Face x London Lobster Cured Resin",
-      "category": "Hybrid",
-      "edge_category": "Infused Joints",
-      "top_category": "Infused Pre-rolls",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444287849_northern_terps_pre_roll.jpeg",
-      "image_local": "229862996.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 12.0,
-          "on_sale": false,
-          "original_price": 12.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "northern-terps-infused-pre-roll-bubble-bath-x-violet-fog-cured-resin"
     },
     {
       "id": 228154021,
