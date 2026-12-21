@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 272,
-    "updated_at": "2026-12-19T21:35:25.762Z",
+    "total_menu_items": 269,
+    "updated_at": "2026-12-20T15:02:34.681Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -507,7 +507,7 @@
     },
     {
       "id": 180051350,
-      "name": "*Fresh Batch!* Koala Tea Grows: Weighted Blanket Smalls",
+      "name": "*1 OZ Left* Koala Tea Grows: Weighted Blanket Smalls",
       "category": "Indica",
       "edge_category": "Smalls",
       "top_category": "Flower",
@@ -588,47 +588,6 @@
       "slug": "koala-tea-farms-toe-cheese-smalls"
     },
     {
-      "id": 159392442,
-      "name": "Wedding Pie Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 3.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444640606_NEW_Wedding_Pieeeee.JPG",
-      "image_local": "159392442.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "method-maine-wedding-pie-smalls"
-    },
-    {
       "id": 227762150,
       "name": "Koala Tea Grows: Permanet Marker Smalls",
       "category": "Indica",
@@ -670,45 +629,45 @@
       "slug": "koala-tea-grows-permanet-marker-smalls"
     },
     {
-      "id": 234723617,
-      "name": "*1 OZ Left* Tourma : Durban Poison",
+      "id": 159392442,
+      "name": "Wedding Pie Smalls",
       "category": "Indica",
-      "edge_category": "Flower",
+      "edge_category": "Smalls",
       "top_category": "Flower",
-      "genetics": "Sativa",
+      "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 4.0,
+      "rating": 3.0,
       "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445017687_Durban_Poison_140.JPG",
-      "image_local": "234723617.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444640606_NEW_Wedding_Pieeeee.JPG",
+      "image_local": "159392442.jpg",
       "prices": [
         {
           "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
           "price": 20.0,
           "on_sale": false,
           "original_price": 20.0
         },
         {
-          "label": "1/4 oz",
+          "label": "1/2 oz",
           "price": 40.0,
           "on_sale": false,
           "original_price": 40.0
         },
         {
-          "label": "1/2 oz",
-          "price": 70.0,
-          "on_sale": false,
-          "original_price": 70.0
-        },
-        {
           "label": "1 oz",
-          "price": 140.0,
+          "price": 80.0,
           "on_sale": false,
-          "original_price": 140.0
+          "original_price": 80.0
         }
       ],
       "current_deal_title": "Mix and Match Ounces",
-      "slug": "wild-nose-tourma-durban-poison"
+      "slug": "method-maine-wedding-pie-smalls"
     },
     {
       "id": 208527160,
@@ -957,6 +916,47 @@
       "slug": "g-r-farms-face-off-smalls"
     },
     {
+      "id": 225133193,
+      "name": "*HALF OZ LEFT!* Chilled Cherry Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 3.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443693350_Stuffed_Cherry.JPG",
+      "image_local": "225133193.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 40.0,
+          "on_sale": false,
+          "original_price": 40.0
+        },
+        {
+          "label": "1 oz",
+          "price": 80.0,
+          "on_sale": false,
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "cannoisseur-stuffed-cherry-smalls"
+    },
+    {
       "id": 239402579,
       "name": "*Fire!* Method Maine : Where's My Bike",
       "category": "Indica",
@@ -996,47 +996,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "fire-method-maine-where-s-my-bike"
-    },
-    {
-      "id": 225133193,
-      "name": "*HALF OZ LEFT!* Chilled Cherry Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443693350_Stuffed_Cherry.JPG",
-      "image_local": "225133193.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "cannoisseur-stuffed-cherry-smalls"
     },
     {
       "id": 238382501,
@@ -1326,6 +1285,47 @@
       "slug": "native-relief-garlic-breath-smalls"
     },
     {
+      "id": 239386230,
+      "name": "Method Maine: Pink Ink smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.0,
+      "reviews_count": 1,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446086385_Pink_ink_method_new.JPG",
+      "image_local": "239386230.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 40.0,
+          "on_sale": false,
+          "original_price": 40.0
+        },
+        {
+          "label": "1 oz",
+          "price": 80.0,
+          "on_sale": false,
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "method-maine-pink-ink-smalls"
+    },
+    {
       "id": 237576985,
       "name": "Garlic Z Smalls",
       "category": "Indica",
@@ -1367,47 +1367,6 @@
       "slug": "garlic-z-smalls"
     },
     {
-      "id": 237562770,
-      "name": "Ludens Smalls (Honey Banana X Sherbanger)",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445713996_Ludens_11_24.JPG",
-      "image_local": "237562770.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "ludens-smalls"
-    },
-    {
       "id": 239402832,
       "name": "Method Maine : Blue Zushi Smalls",
       "category": "Indica",
@@ -1415,8 +1374,8 @@
       "top_category": "Flower",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
+      "rating": 3.0,
+      "reviews_count": 1,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446091278_blue_zushi_method_maine_new.JPG",
       "image_local": "239402832.jpg",
       "prices": [
@@ -1456,8 +1415,8 @@
       "top_category": "Flower",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
+      "rating": 3.0,
+      "reviews_count": 1,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446091443_critical_cheese_method_maine.JPG",
       "image_local": "239403140.jpg",
       "prices": [
@@ -1488,6 +1447,47 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "method-maine-critical-cheese-smalls"
+    },
+    {
+      "id": 237562770,
+      "name": "Ludens Smalls (Honey Banana X Sherbanger)",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445713996_Ludens_11_24.JPG",
+      "image_local": "237562770.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 40.0,
+          "on_sale": false,
+          "original_price": 40.0
+        },
+        {
+          "label": "1 oz",
+          "price": 80.0,
+          "on_sale": false,
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "ludens-smalls"
     },
     {
       "id": 239403041,
@@ -1611,47 +1611,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "fire-method-maine-bolo-runtz-smalls"
-    },
-    {
-      "id": 239386230,
-      "name": "Method Maine: Pink Ink smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446086385_Pink_ink_method_new.JPG",
-      "image_local": "239386230.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "method-maine-pink-ink-smalls"
     },
     {
       "id": 235905140,
@@ -2487,6 +2446,47 @@
       "slug": "mix-and-match-any-8ths-of-live-rosin-for-a-350"
     },
     {
+      "id": 226901391,
+      "name": "Northern Terps: Hash Burger Live Rosin 3.5G",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443909676_new_hash_burg.JPG",
+      "image_local": "226901391.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "northern-terps-hash-burger-live-rosin-3-5g"
+    },
+    {
       "id": 183796134,
       "name": "Trop Cherry Cured Resin 14G Baller",
       "category": "Concentrate",
@@ -2773,29 +2773,6 @@
       ],
       "current_deal_title": null,
       "slug": "pink-starburst-14g-cured-resin-baller-jar"
-    },
-    {
-      "id": 234837840,
-      "name": "Pink Starburst Cured Resin 1g",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445039974_smarties.JPG",
-      "image_local": "234837840.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "smarties-cured-resin-1g"
     },
     {
       "id": 152503392,
@@ -3085,47 +3062,6 @@
       ],
       "current_deal_title": null,
       "slug": "strawberry-milk-1g-thc-distillate-penjamin"
-    },
-    {
-      "id": 226901391,
-      "name": "Northern Terps: Hash Burger Live Rosin 3.5G",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443909676_new_hash_burg.JPG",
-      "image_local": "226901391.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "northern-terps-hash-burger-live-rosin-3-5g"
     },
     {
       "id": 226906597,
@@ -7242,29 +7178,6 @@
       ],
       "current_deal_title": null,
       "slug": "northern-terps-infused-pre-roll-caramel-apple-gelato-x-blue-andes-cured-resin"
-    },
-    {
-      "id": 226280954,
-      "name": "Northern Terps: Infused Pre Roll Maple Dunks x Purple Rain Cured Resin",
-      "category": "Hybrid",
-      "edge_category": "Infused Joints",
-      "top_category": "Infused Pre-rolls",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443805850_northern_terps_pre_roll.JPG",
-      "image_local": "226280954.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 12.0,
-          "on_sale": false,
-          "original_price": 12.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "northern-terps-infused-pre-roll-violet-fog-x-tech-9-cured-resin"
     },
     {
       "id": 229863165,
