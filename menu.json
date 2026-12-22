@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_menu_items": 269,
+    "total_menu_items": 264,
     "updated_at": "2026-12-20T15:02:34.681Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
@@ -875,47 +875,6 @@
       "slug": "g-r-farms-gg4-x-dosido-smalls"
     },
     {
-      "id": 227362123,
-      "name": "*60/OZ*! GR Farms: Animal Mints x Kush Mints Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443968265_Face_Off_GR_farm.JPG",
-      "image_local": "227362123.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "g-r-farms-face-off-smalls"
-    },
-    {
       "id": 225133193,
       "name": "*HALF OZ LEFT!* Chilled Cherry Smalls",
       "category": "Indica",
@@ -1780,29 +1739,6 @@
       ],
       "current_deal_title": null,
       "slug": "lonely-bones-blue-dream-1g-thc-distillate-screw-on-thread"
-    },
-    {
-      "id": 207396042,
-      "name": "Super Lemon Mac | Solvent | 1g",
-      "category": "Concentrate",
-      "edge_category": "Solvent",
-      "top_category": "Concentrates",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/439064592_new_screw_on_pic.jpg",
-      "image_local": "207396042.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "lonely-bones-super-lemon-mac-1g-thc-distillate-screw-on-thread"
     },
     {
       "id": 237540237,
@@ -3175,29 +3111,6 @@
       "slug": "riptide-rush-live-hash-rosin-3-5g-baller"
     },
     {
-      "id": 211713034,
-      "name": "Tropicana Cookies Cured Resin 1G",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445631671_trop_cookies.JPG",
-      "image_local": "211713034.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "sherbdawg-cured-resin-1g"
-    },
-    {
       "id": 238409240,
       "name": "Apple Fritter 1g Cured Resin",
       "category": "Concentrate",
@@ -3381,29 +3294,6 @@
       ],
       "current_deal_title": null,
       "slug": "gorilla-glue-1g-cured-resin"
-    },
-    {
-      "id": 211333318,
-      "name": "Grape Candy Live Rosin 1G",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441259984_gcandy.JPG",
-      "image_local": "211333318.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 35.0,
-          "on_sale": false,
-          "original_price": 35.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "grape-candy-live-rosin-1g"
     },
     {
       "id": 220446771,
@@ -6603,29 +6493,6 @@
       ],
       "current_deal_title": null,
       "slug": "cannoisseur-hall-of-fame-1g-pre-roll"
-    },
-    {
-      "id": 235324001,
-      "name": "Cannoisseur: Rainbow Guava 1g pre roll",
-      "category": "Preroll",
-      "edge_category": "Joints",
-      "top_category": "Pre-Rolls",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445131079_443456091_canna_pre_rolls.jpeg",
-      "image_local": "235324001.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 6.0,
-          "on_sale": false,
-          "original_price": 6.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "cannoisseur-rainbow-guava-1g-pre-roll"
     },
     {
       "id": 223559067,
