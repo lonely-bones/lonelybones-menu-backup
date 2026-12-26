@@ -514,7 +514,7 @@
       "genetics": "Hybrid",
       "thc_pct": 0.0,
       "rating": 5.0,
-      "reviews_count": 3,
+      "reviews_count": 4,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445589807_chicken_milk.JPG",
       "image_local": "182835404.jpg",
       "prices": [
@@ -670,6 +670,47 @@
       "slug": "100-oz-method-maine-neon-drip"
     },
     {
+      "id": 239402579,
+      "name": "*Fire!* Method Maine : Where's My Bike",
+      "category": "Indica",
+      "edge_category": "Flower",
+      "top_category": "Flower",
+      "genetics": "Sativa",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446091047_Where_s_my_bike_Method_Maine_100.JPG",
+      "image_local": "239402579.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 50.0,
+          "on_sale": false,
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "fire-method-maine-where-s-my-bike"
+    },
+    {
       "id": 239386382,
       "name": "Method Maine : Gas Face Smalls",
       "category": "Indica",
@@ -711,6 +752,88 @@
       "slug": "method-maine-gas-face-smalls"
     },
     {
+      "id": 238486188,
+      "name": "Northern Terps: War Paint (Miracle Grow X RudeBoi OG)",
+      "category": "Indica",
+      "edge_category": "Flower",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445925450_war_paint.JPG",
+      "image_local": "238486188.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 50.0,
+          "on_sale": false,
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "northern-terps-war-paint"
+    },
+    {
+      "id": 239095811,
+      "name": "Tourma Cannabis: Colorado Cough",
+      "category": "Indica",
+      "edge_category": "Buds",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446020136_coloroado_cough.JPG",
+      "image_local": "239095811.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 50.0,
+          "on_sale": false,
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "tourma-cannabis-colorado-cough"
+    },
+    {
       "id": 227351724,
       "name": "*$60/OZ!* GR Farms: GG4 X Dosido Smalls",
       "category": "Indica",
@@ -750,47 +873,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "g-r-farms-gg4-x-dosido-smalls"
-    },
-    {
-      "id": 239402579,
-      "name": "*Fire!* Method Maine : Where's My Bike",
-      "category": "Indica",
-      "edge_category": "Flower",
-      "top_category": "Flower",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446091047_Where_s_my_bike_Method_Maine_100.JPG",
-      "image_local": "239402579.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "fire-method-maine-where-s-my-bike"
     },
     {
       "id": 238382501,
@@ -875,47 +957,6 @@
       "slug": "frozen-bag-smalls"
     },
     {
-      "id": 238486188,
-      "name": "Northern Terps: War Paint (Miracle Grow X RudeBoi OG)",
-      "category": "Indica",
-      "edge_category": "Flower",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445925450_war_paint.JPG",
-      "image_local": "238486188.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "northern-terps-war-paint"
-    },
-    {
       "id": 233662364,
       "name": "P.L.H. (Peace Love & Harmony) Smalls",
       "category": "Indica",
@@ -957,17 +998,17 @@
       "slug": "p-l-h-peace-love-harmony-smalls"
     },
     {
-      "id": 239095811,
-      "name": "Tourma Cannabis: Colorado Cough",
+      "id": 239095986,
+      "name": "Tourma Cannabis: Motor Breath 15",
       "category": "Indica",
       "edge_category": "Buds",
       "top_category": "Flower",
-      "genetics": "Hybrid",
+      "genetics": "Indica",
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446020136_coloroado_cough.JPG",
-      "image_local": "239095811.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446020191_mb15.JPG",
+      "image_local": "239095986.jpg",
       "prices": [
         {
           "label": "1/8 oz",
@@ -995,7 +1036,7 @@
         }
       ],
       "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-cannabis-colorado-cough"
+      "slug": "tourma-cannabis-motor-breath-15"
     },
     {
       "id": 177985331,
@@ -1447,47 +1488,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "northern-terps-currency"
-    },
-    {
-      "id": 239095986,
-      "name": "Tourma Cannabis: Motor Breath 15",
-      "category": "Indica",
-      "edge_category": "Buds",
-      "top_category": "Flower",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446020191_mb15.JPG",
-      "image_local": "239095986.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-cannabis-motor-breath-15"
     },
     {
       "id": 207395282,
