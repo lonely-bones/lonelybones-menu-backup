@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_menu_items": 251,
-    "updated_at": "2026-12-28T21:05:06.450Z",
+    "total_menu_items": 254,
+    "updated_at": "2026-12-30T15:17:28.433Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -9,8 +9,8 @@
   },
   "products": [
     {
-      "id": 231406061,
-      "name": "*Employee Favorite* FIFO: Orange Mints Live Rosin 1G",
+      "id": 236112997,
+      "name": "*Fresh Batch!* FIFO: Melted Strawberries Live Rosin 3.5G Baller",
       "category": "Concentrate",
       "edge_category": "Cold Cure Badder",
       "top_category": "Concentrates",
@@ -18,59 +18,77 @@
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444487562_orange1G.JPG",
-      "image_local": "231406061.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 35.0,
-          "on_sale": false,
-          "original_price": 35.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "fifo-orange-mints-live-rosin-1g"
-    },
-    {
-      "id": 184388988,
-      "name": "$60/OZ!* Koala Tea Grows: Tortuga Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.9,
-      "reviews_count": 14,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/438417054_dlishssy.jpeg",
-      "image_local": "184388988.jpeg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445262810_melted_strawbs.JPG",
+      "image_local": "236112997.jpg",
       "prices": [
         {
           "label": "1/8 oz",
-          "price": 10.0,
+          "price": 90.0,
           "on_sale": false,
-          "original_price": 10.0
+          "original_price": 90.0
         },
         {
           "label": "1/4 oz",
-          "price": 20.0,
+          "price": 180.0,
           "on_sale": false,
-          "original_price": 20.0
+          "original_price": 180.0
         },
         {
           "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "fifo-melted-strawberries-live-rosin-3-5g-baller"
+    },
+    {
+      "id": 240690126,
+      "name": "*NEW!* Northern Terps : Super Nova",
+      "category": "Indica",
+      "edge_category": "Flower",
+      "top_category": "Flower",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446287269_Super_NOVA_NT.JPG",
+      "image_local": "240690126.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
           "price": 30.0,
           "on_sale": false,
           "original_price": 30.0
         },
         {
-          "label": "1 oz",
-          "price": 60.0,
+          "label": "1/2 oz",
+          "price": 50.0,
           "on_sale": false,
-          "original_price": 60.0
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
         }
       ],
       "current_deal_title": "Mix and Match Ounces",
-      "slug": "new-koala-tea-grows-d-lish-smalls"
+      "slug": "new-northern-terps-super-nova"
     },
     {
       "id": 185245820,
@@ -366,7 +384,7 @@
     },
     {
       "id": 182957686,
-      "name": "*Fresh Batch!* Tourma: Apple Fritter",
+      "name": "(HALF OZ LEFT!) Tourma: Apple Fritter",
       "category": "Indica",
       "edge_category": "Flower",
       "top_category": "Flower",
@@ -486,6 +504,47 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "tourma-blue-slushie"
+    },
+    {
+      "id": 184388988,
+      "name": "$60/OZ!* Koala Tea Grows: Tortuga Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.9,
+      "reviews_count": 14,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/438417054_dlishssy.jpeg",
+      "image_local": "184388988.jpeg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "new-koala-tea-grows-d-lish-smalls"
     },
     {
       "id": 180051350,
@@ -652,47 +711,6 @@
       "slug": "g-r-farms-gush-mintz-smalls"
     },
     {
-      "id": 238486188,
-      "name": "*1 OZ Left* Northern Terps: War Paint (Miracle Grow X RudeBoi OG)",
-      "category": "Indica",
-      "edge_category": "Flower",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445925450_war_paint.JPG",
-      "image_local": "238486188.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "northern-terps-war-paint"
-    },
-    {
       "id": 239434244,
       "name": "*100/OZ!* Method Maine : Neon Drip",
       "category": "Indica",
@@ -732,47 +750,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "100-oz-method-maine-neon-drip"
-    },
-    {
-      "id": 239402579,
-      "name": "*Fire!* Method Maine : (1/2oz Left) Where's My Bike",
-      "category": "Indica",
-      "edge_category": "Flower",
-      "top_category": "Flower",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446091047_Where_s_my_bike_Method_Maine_100.JPG",
-      "image_local": "239402579.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "fire-method-maine-where-s-my-bike"
     },
     {
       "id": 239386382,
@@ -816,17 +793,17 @@
       "slug": "method-maine-gas-face-smalls"
     },
     {
-      "id": 239095811,
-      "name": "Tourma Cannabis: Colorado Cough",
+      "id": 237017220,
+      "name": "Northern Terps: Double Stuffed (Platinum White x Cookies & Cream)",
       "category": "Indica",
-      "edge_category": "Buds",
+      "edge_category": "Flower",
       "top_category": "Flower",
-      "genetics": "Hybrid",
+      "genetics": "Indica",
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446020136_coloroado_cough.JPG",
-      "image_local": "239095811.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445581713_double_stuffed.JPG",
+      "image_local": "237017220.jpg",
       "prices": [
         {
           "label": "1/8 oz",
@@ -854,7 +831,48 @@
         }
       ],
       "current_deal_title": "Mix and Match Ounces",
-      "slug": "tourma-cannabis-colorado-cough"
+      "slug": "northern-terps-double-stuffed-platinum-white-x-cookies-cream"
+    },
+    {
+      "id": 227850638,
+      "name": "Northern Terps: Black Ice (Black Domina x White Widow)",
+      "category": "Indica",
+      "edge_category": "Buds",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.7,
+      "reviews_count": 3,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444036300_black_ice.JPG",
+      "image_local": "227850638.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 15.0,
+          "on_sale": false,
+          "original_price": 15.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 50.0,
+          "on_sale": false,
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": "Mix and Match Ounces",
+      "slug": "northern-terps-black-ice-black-domina-x-white-widow"
     },
     {
       "id": 239386230,
@@ -1183,47 +1201,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "native-relief-garlic-breath-smalls"
-    },
-    {
-      "id": 237576985,
-      "name": "Garlic Z Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": null,
-      "thc_pct": 0.0,
-      "rating": 3.0,
-      "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445716288_garlic_z.JPG",
-      "image_local": "237576985.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "garlic-z-smalls"
     },
     {
       "id": 239402832,
@@ -1593,47 +1570,6 @@
       ],
       "current_deal_title": "Mix and Match Ounces",
       "slug": "fire-method-maine-bolo-runtz-smalls"
-    },
-    {
-      "id": 235905140,
-      "name": "Motor Breath Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445230448_Sour_G_10_28_80.JPG",
-      "image_local": "235905140.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "motor-breath-smalls-f4df361c-ffc0-4565-b91a-3fa99b217edc"
     },
     {
       "id": 207395282,
@@ -3022,6 +2958,88 @@
       "slug": "bolo-runtz-cured-resin-14g-baller-jar"
     },
     {
+      "id": 209072001,
+      "name": "FIFO : GMO RootBeer Live Hash Rosin 3.5G Baller",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441153068_groot.JPG",
+      "image_local": "209072001.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "gmo-rootbeer-live-hash-rosin-3-5g"
+    },
+    {
+      "id": 233458633,
+      "name": "FIFO: Forbidden Fruit Cake Live Hash Rosin 3.5G Baller",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 2,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442346975_bloodhoney.JPG",
+      "image_local": "233458633.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "fifo-forbidden-fruit-cake-live-hash-rosin-3-5g-baller"
+    },
+    {
       "id": 219576681,
       "name": "Gelato 33 Cured Resin 14G Baller",
       "category": "Concentrate",
@@ -3587,8 +3605,8 @@
       "slug": "lonely-bones-candy-rain-cured-resin-penz-1g"
     },
     {
-      "id": 223653553,
-      "name": "(1 Left!) FIFO: Forbidden Fruit Cake Live Rosin",
+      "id": 231406061,
+      "name": "*Employee Favorite* FIFO: Orange Mints Live Rosin 1G",
       "category": "Concentrate",
       "edge_category": "Cold Cure Badder",
       "top_category": "Concentrates",
@@ -3596,8 +3614,8 @@
       "thc_pct": 0.0,
       "rating": 0.0,
       "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443468682_forbidden_cake.JPG",
-      "image_local": "223653553.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444487562_orange1G.JPG",
+      "image_local": "231406061.jpg",
       "prices": [
         {
           "label": "1 g",
@@ -3607,7 +3625,7 @@
         }
       ],
       "current_deal_title": null,
-      "slug": "fifo-forbidden-cake-live-rosin"
+      "slug": "fifo-orange-mints-live-rosin-1g"
     },
     {
       "id": 237544981,
@@ -6016,7 +6034,7 @@
       "genetics": null,
       "thc_pct": 0.0,
       "rating": 4.8,
-      "reviews_count": 16,
+      "reviews_count": 17,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441439565_Caddy_Liquid_diamond.JPG",
       "image_local": "212118779.jpg",
       "prices": [
@@ -6765,6 +6783,75 @@
       ],
       "current_deal_title": null,
       "slug": "northern-terps-infused-pre-roll-bankroll-x-amaretto-sour-cured-resin"
+    },
+    {
+      "id": 229862447,
+      "name": "Northern Terps: Infused Pre roll Guelah Papaya x Front Porch Sittin Cured Resin",
+      "category": "Hybrid",
+      "edge_category": "Infused Joints",
+      "top_category": "Infused Pre-rolls",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444287849_northern_terps_pre_roll.jpeg",
+      "image_local": "229862447.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 12.0,
+          "on_sale": false,
+          "original_price": 12.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "northern-terps-infused-pre-roll-bubble-bath-x-sour-sherb-cured-resin"
+    },
+    {
+      "id": 226280838,
+      "name": "Northern Terps: Infused Pre Roll Lemon Cherry Sherb x Modified Grapes Cured Resin",
+      "category": "Hybrid",
+      "edge_category": "Infused Joints",
+      "top_category": "Infused Pre-rolls",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/443805850_northern_terps_pre_roll.JPG",
+      "image_local": "226280838.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 12.0,
+          "on_sale": false,
+          "original_price": 12.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "northern-terps-infused-pre-roll-blood-money-x-black-spritzer-cured-resin"
+    },
+    {
+      "id": 229862996,
+      "name": "Northern Terps: Infused Pre Roll Pie Face x London Lobster Cured Resin",
+      "category": "Hybrid",
+      "edge_category": "Infused Joints",
+      "top_category": "Infused Pre-rolls",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444287849_northern_terps_pre_roll.jpeg",
+      "image_local": "229862996.jpg",
+      "prices": [
+        {
+          "label": "each",
+          "price": 12.0,
+          "on_sale": false,
+          "original_price": 12.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "northern-terps-infused-pre-roll-bubble-bath-x-violet-fog-cured-resin"
     },
     {
       "id": 228154021,
