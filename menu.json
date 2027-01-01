@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_menu_items": 260,
-    "updated_at": "2026-12-31T15:54:25.111Z",
+    "updated_at": "2026-12-31T22:49:26.764Z",
     "has_lab_measured_items": true,
     "has_live_menu": false,
     "personalized": false,
@@ -87,7 +87,7 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "new-northern-terps-super-nova"
     },
     {
@@ -174,7 +174,7 @@
           "original_price": 140.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "gmo"
     },
     {
@@ -215,7 +215,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "cap-junky-smalls-ac03ef61-bca1-4883-b94a-8053debbffa8"
     },
     {
@@ -256,8 +256,49 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "new-cannaisseur-grape-gas"
+    },
+    {
+      "id": 176563287,
+      "name": "*$60/OZ* GR Farm Purple Ice Water Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.8,
+      "reviews_count": 4,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977353_Purple_Ice_Water_60.JPG",
+      "image_local": "176563287.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "purple-ice-water-smalls"
     },
     {
       "id": 216198954,
@@ -297,49 +338,8 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "koala-tea-grows-neon-drip-smalls"
-    },
-    {
-      "id": 176563287,
-      "name": "*$60/OZ* GR Farm Purple Ice Water Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.7,
-      "reviews_count": 3,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977353_Purple_Ice_Water_60.JPG",
-      "image_local": "176563287.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "purple-ice-water-smalls"
     },
     {
       "id": 206742151,
@@ -379,49 +379,8 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "insane-koala-tea-grows-obama-runtz"
-    },
-    {
-      "id": 210992006,
-      "name": "*1/2 OZ Left!* GR Farms : SUPER BOOF",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 4,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444977379_Pink_Guava_60.JPG",
-      "image_local": "210992006.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "g-r-farms-zoap-smalls"
     },
     {
       "id": 226706157,
@@ -461,7 +420,7 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "tourma-blue-slushie"
     },
     {
@@ -472,8 +431,8 @@
       "top_category": "Flower",
       "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 4.9,
-      "reviews_count": 14,
+      "rating": 4.7,
+      "reviews_count": 15,
       "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/438417054_dlishssy.jpeg",
       "image_local": "184388988.jpeg",
       "prices": [
@@ -502,8 +461,49 @@
           "original_price": 60.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "new-koala-tea-grows-d-lish-smalls"
+    },
+    {
+      "id": 210992106,
+      "name": "*60/OZ!* GR Farms: Gush Mintz Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 5.0,
+      "reviews_count": 3,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441189548_Gush_Mintz_new.JPG",
+      "image_local": "210992106.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 30.0,
+          "on_sale": false,
+          "original_price": 30.0
+        },
+        {
+          "label": "1 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "g-r-farms-gush-mintz-smalls"
     },
     {
       "id": 182835404,
@@ -543,7 +543,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "koala-tea-farms-toe-cheese-smalls"
     },
     {
@@ -584,49 +584,49 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-wedding-pie-smalls"
     },
     {
-      "id": 210992106,
-      "name": "*60/OZ!* GR Farms: Gush Mintz Smalls",
+      "id": 227850638,
+      "name": "Northern Terps: Black Ice (Black Domina x White Widow)",
       "category": "Indica",
-      "edge_category": "Smalls",
+      "edge_category": "Buds",
       "top_category": "Flower",
-      "genetics": "Indica",
+      "genetics": "Hybrid",
       "thc_pct": 0.0,
-      "rating": 5.0,
-      "reviews_count": 2,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/441189548_Gush_Mintz_new.JPG",
-      "image_local": "210992106.jpg",
+      "rating": 4.7,
+      "reviews_count": 3,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444036300_black_ice.JPG",
+      "image_local": "227850638.jpg",
       "prices": [
         {
           "label": "1/8 oz",
-          "price": 10.0,
+          "price": 15.0,
           "on_sale": false,
-          "original_price": 10.0
+          "original_price": 15.0
         },
         {
           "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
           "price": 30.0,
           "on_sale": false,
           "original_price": 30.0
         },
         {
-          "label": "1 oz",
-          "price": 60.0,
+          "label": "1/2 oz",
+          "price": 50.0,
           "on_sale": false,
-          "original_price": 60.0
+          "original_price": 50.0
+        },
+        {
+          "label": "1 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "g-r-farms-gush-mintz-smalls"
+      "current_deal_title": null,
+      "slug": "northern-terps-black-ice-black-domina-x-white-widow"
     },
     {
       "id": 239434244,
@@ -666,7 +666,7 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "100-oz-method-maine-neon-drip"
     },
     {
@@ -707,8 +707,49 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-gas-face-smalls"
+    },
+    {
+      "id": 240551734,
+      "name": "Method Maine: Amnesia Haze Smalls",
+      "category": "Indica",
+      "edge_category": "Smalls",
+      "top_category": "Flower",
+      "genetics": "Sativa",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446262510_amnesdia.JPG",
+      "image_local": "240551734.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 20.0,
+          "on_sale": false,
+          "original_price": 20.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 40.0,
+          "on_sale": false,
+          "original_price": 40.0
+        },
+        {
+          "label": "1 oz",
+          "price": 80.0,
+          "on_sale": false,
+          "original_price": 80.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "method-maine-amnesia-haze-smalls"
     },
     {
       "id": 237017220,
@@ -748,49 +789,8 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "northern-terps-double-stuffed-platinum-white-x-cookies-cream"
-    },
-    {
-      "id": 227850638,
-      "name": "Northern Terps: Black Ice (Black Domina x White Widow)",
-      "category": "Indica",
-      "edge_category": "Buds",
-      "top_category": "Flower",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 4.7,
-      "reviews_count": 3,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444036300_black_ice.JPG",
-      "image_local": "227850638.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 15.0,
-          "on_sale": false,
-          "original_price": 15.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 30.0,
-          "on_sale": false,
-          "original_price": 30.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 50.0,
-          "on_sale": false,
-          "original_price": 50.0
-        },
-        {
-          "label": "1 oz",
-          "price": 100.0,
-          "on_sale": false,
-          "original_price": 100.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "northern-terps-black-ice-black-domina-x-white-widow"
     },
     {
       "id": 239386230,
@@ -830,7 +830,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-pink-ink-smalls"
     },
     {
@@ -871,49 +871,8 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "alein-dawg-smalls"
-    },
-    {
-      "id": 240551734,
-      "name": "Method Maine: Amnesia Haze Smalls",
-      "category": "Indica",
-      "edge_category": "Smalls",
-      "top_category": "Flower",
-      "genetics": "Sativa",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446262510_amnesdia.JPG",
-      "image_local": "240551734.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 20.0,
-          "on_sale": false,
-          "original_price": 20.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 40.0,
-          "on_sale": false,
-          "original_price": 40.0
-        },
-        {
-          "label": "1 oz",
-          "price": 80.0,
-          "on_sale": false,
-          "original_price": 80.0
-        }
-      ],
-      "current_deal_title": "Mix and Match Ounces",
-      "slug": "method-maine-amnesia-haze-smalls"
     },
     {
       "id": 240553048,
@@ -953,7 +912,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-pink-passion-smalls"
     },
     {
@@ -994,7 +953,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "northern-terps-currency"
     },
     {
@@ -1035,7 +994,7 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "tourma-cannabis-motor-breath-15"
     },
     {
@@ -1076,7 +1035,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "native-relief-garlic-breath-smalls"
     },
     {
@@ -1117,7 +1076,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-blue-zushi-smalls"
     },
     {
@@ -1158,7 +1117,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-critical-cheese-smalls"
     },
     {
@@ -1199,7 +1158,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "frozen-marker-smalls"
     },
     {
@@ -1240,7 +1199,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "girl-scout-glue-smalls-6ad9c174-050c-4f07-9985-fd3190464d94"
     },
     {
@@ -1281,7 +1240,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "grape-pie-smalls"
     },
     {
@@ -1322,7 +1281,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "ludens-smalls"
     },
     {
@@ -1363,7 +1322,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-headband-smalls"
     },
     {
@@ -1404,7 +1363,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-maine-riptide-rush-smalls"
     },
     {
@@ -1445,7 +1404,7 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-blue-cocktail"
     },
     {
@@ -1486,7 +1445,7 @@
           "original_price": 80.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "fire-method-maine-bolo-runtz-smalls"
     },
     {
@@ -1527,7 +1486,7 @@
           "original_price": 100.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "method-headband"
     },
     {
@@ -2518,6 +2477,35 @@
       "slug": "mule-fuel-cured-resin-14g-baller"
     },
     {
+      "id": 164788352,
+      "name": "Sub-Zero Cured Resin 14g Baller Jar",
+      "category": "Concentrate",
+      "edge_category": "Solvent",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 4.9,
+      "reviews_count": 7,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444286396_Sub_zero.JPG",
+      "image_local": "164788352.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        },
+        {
+          "label": "1 oz",
+          "price": 200.0,
+          "on_sale": false,
+          "original_price": 200.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "eclipse-farms-sub-zero-cured-resin-14g-baller-jar"
+    },
+    {
       "id": 207911795,
       "name": "Ice Cream Cake Cured Resin 14G Baller",
       "category": "Concentrate",
@@ -2545,6 +2533,47 @@
       ],
       "current_deal_title": null,
       "slug": "ice-cream-cake-cured-resin-14g-baller"
+    },
+    {
+      "id": 240703304,
+      "name": "*NEW!* Dialed In Farms : OD X ZChem Live Rosin 3.5G",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446289594_OD_X_ZCHEM_DIALED_IN_3.5G.JPG",
+      "image_local": "240703304.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "new-dialed-in-farms-od-x-zchem-live-rosin-3-5g"
     },
     {
       "id": 152503392,
@@ -2609,6 +2638,76 @@
       ],
       "current_deal_title": null,
       "slug": "cadillac-live-liquid-diamond-glitter-bomb-x-red-congolese-2g-penjamin"
+    },
+    {
+      "id": 239222905,
+      "name": "Cap Junky 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446050605_cap_junky.JPG",
+      "image_local": "239222905.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 60.0,
+          "on_sale": false,
+          "original_price": 60.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "cap-junky-1g-cured-resin"
+    },
+    {
+      "id": 240695112,
+      "name": "Dialed In Farms : Brain Stain Live Rosin 3.5G",
+      "category": "Concentrate",
+      "edge_category": "Cold Cure Badder",
+      "top_category": "Concentrates",
+      "genetics": "Indica",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446288699_gmo3.5.JPG",
+      "image_local": "240695112.jpg",
+      "prices": [
+        {
+          "label": "1/8 oz",
+          "price": 90.0,
+          "on_sale": false,
+          "original_price": 90.0
+        },
+        {
+          "label": "1/4 oz",
+          "price": 180.0,
+          "on_sale": false,
+          "original_price": 180.0
+        },
+        {
+          "label": "1/2 oz",
+          "price": 350.0,
+          "on_sale": false,
+          "original_price": 350.0
+        },
+        {
+          "label": "1 oz",
+          "price": 650.0,
+          "on_sale": false,
+          "original_price": 650.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "dialed-in-farms-brain-stain-live-rosin-3-5g"
     },
     {
       "id": 225945490,
@@ -3022,33 +3121,27 @@
       "slug": "fiji-applez-cured-resin-14g-baller-jar"
     },
     {
-      "id": 239134103,
-      "name": "Gorilla Glue 1g Cured Resin",
+      "id": 220266135,
+      "name": "Hash Burger 14g Cured Resin Baller Jar",
       "category": "Concentrate",
       "edge_category": "Concentrates",
       "top_category": "Concentrates",
-      "genetics": "Hybrid",
+      "genetics": "Indica",
       "thc_pct": 0.0,
       "rating": 5.0,
       "reviews_count": 1,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446026724_gorilla_glue.JPG",
-      "image_local": "239134103.jpg",
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/442880858_Cream_Caramel.JPG",
+      "image_local": "220266135.jpg",
       "prices": [
         {
-          "label": "1 g",
-          "price": 10.0,
+          "label": "each",
+          "price": 100.0,
           "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
+          "original_price": 100.0
         }
       ],
       "current_deal_title": null,
-      "slug": "gorilla-glue-1g-cured-resin"
+      "slug": "cream-caramel-14g-cured-resin-baller-jar"
     },
     {
       "id": 239134096,
@@ -3616,6 +3709,29 @@
       "slug": "cap-junky-live-rosin-1g"
     },
     {
+      "id": 237208271,
+      "name": "(Only 1 Left) Peach Rings 1g Cured Resin",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445631691_peach_rings.JPG",
+      "image_local": "237208271.jpg",
+      "prices": [
+        {
+          "label": "1 g",
+          "price": 10.0,
+          "on_sale": false,
+          "original_price": 10.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "peach-rings-1g-cured-resin"
+    },
+    {
       "id": 231406061,
       "name": "*Employee Favorite* FIFO: Orange Mints Live Rosin 1G",
       "category": "Concentrate",
@@ -3660,47 +3776,6 @@
       ],
       "current_deal_title": null,
       "slug": "new-dialed-in-farms-od-x-zchem-live-rosin-1g"
-    },
-    {
-      "id": 240703304,
-      "name": "*NEW!* Dialed In Farms : OD X ZChem Live Rosin 3.5G",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446289594_OD_X_ZCHEM_DIALED_IN_3.5G.JPG",
-      "image_local": "240703304.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "new-dialed-in-farms-od-x-zchem-live-rosin-3-5g"
     },
     {
       "id": 237544981,
@@ -3940,76 +4015,6 @@
       ],
       "current_deal_title": null,
       "slug": "cadillac-live-liquid-diamond-assorted-twenty-pack-2g-penjamin"
-    },
-    {
-      "id": 239222905,
-      "name": "Cap Junky 1g Cured Resin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446050605_cap_junky.JPG",
-      "image_local": "239222905.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 60.0,
-          "on_sale": false,
-          "original_price": 60.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "cap-junky-1g-cured-resin"
-    },
-    {
-      "id": 240695112,
-      "name": "Dialed In Farms : Brain Stain Live Rosin 3.5G",
-      "category": "Concentrate",
-      "edge_category": "Cold Cure Badder",
-      "top_category": "Concentrates",
-      "genetics": "Indica",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/446288699_gmo3.5.JPG",
-      "image_local": "240695112.jpg",
-      "prices": [
-        {
-          "label": "1/8 oz",
-          "price": 90.0,
-          "on_sale": false,
-          "original_price": 90.0
-        },
-        {
-          "label": "1/4 oz",
-          "price": 180.0,
-          "on_sale": false,
-          "original_price": 180.0
-        },
-        {
-          "label": "1/2 oz",
-          "price": 350.0,
-          "on_sale": false,
-          "original_price": 350.0
-        },
-        {
-          "label": "1 oz",
-          "price": 650.0,
-          "on_sale": false,
-          "original_price": 650.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "dialed-in-farms-brain-stain-live-rosin-3-5g"
     },
     {
       "id": 235364607,
@@ -5400,29 +5405,6 @@
       "slug": "norhtern-terps-grape-pie-live-hash-rosin-3-5g-baller"
     },
     {
-      "id": 237208271,
-      "name": "Peach Rings 1g Cured Resin",
-      "category": "Concentrate",
-      "edge_category": "Concentrates",
-      "top_category": "Concentrates",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445631691_peach_rings.JPG",
-      "image_local": "237208271.jpg",
-      "prices": [
-        {
-          "label": "1 g",
-          "price": 10.0,
-          "on_sale": false,
-          "original_price": 10.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "peach-rings-1g-cured-resin"
-    },
-    {
       "id": 238145770,
       "name": "Royal Jelly Cured resin 14g Baller Jar",
       "category": "Concentrate",
@@ -5498,6 +5480,29 @@
       "slug": "strawberry-cough-1g-cured-resin"
     },
     {
+      "id": 233941571,
+      "name": "Strawberry Diesel 14g Cured Resin Baller Jar",
+      "category": "Concentrate",
+      "edge_category": "Concentrates",
+      "top_category": "Concentrates",
+      "genetics": "Hybrid",
+      "thc_pct": 0.0,
+      "rating": 0.0,
+      "reviews_count": 0,
+      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/444873151_melted_strawberry.JPG",
+      "image_local": "233941571.jpg",
+      "prices": [
+        {
+          "label": "1/2 oz",
+          "price": 100.0,
+          "on_sale": false,
+          "original_price": 100.0
+        }
+      ],
+      "current_deal_title": null,
+      "slug": "melted-strawberry-14g-cured-resin-baller-jar"
+    },
+    {
       "id": 209696858,
       "name": "Tourma Cannabis: Kush Mints x The Soap Live Rosin 1G",
       "category": "Concentrate",
@@ -5546,7 +5551,7 @@
           "original_price": 40.0
         }
       ],
-      "current_deal_title": "Mix and Match Ounces",
+      "current_deal_title": null,
       "slug": "lonely-bones-ready-to-roll"
     },
     {
@@ -6353,29 +6358,6 @@
       ],
       "current_deal_title": null,
       "slug": "cannaseaur-5-pack-mix-and-match-for-25"
-    },
-    {
-      "id": 235323998,
-      "name": "Cannoisseur: Hall of Fame 1g pre roll",
-      "category": "Preroll",
-      "edge_category": "Joints",
-      "top_category": "Pre-Rolls",
-      "genetics": "Hybrid",
-      "thc_pct": 0.0,
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image_remote": "https://images.weedmaps.com/pictures/users/013/483/294/445131079_443456091_canna_pre_rolls.jpeg",
-      "image_local": "235323998.jpg",
-      "prices": [
-        {
-          "label": "each",
-          "price": 6.0,
-          "on_sale": false,
-          "original_price": 6.0
-        }
-      ],
-      "current_deal_title": null,
-      "slug": "cannoisseur-hall-of-fame-1g-pre-roll"
     },
     {
       "id": 233941425,
